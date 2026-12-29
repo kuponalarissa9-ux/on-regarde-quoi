@@ -1,0 +1,1112 @@
+{
+  "France": {
+    "affiches_originales": [
+      {
+        "nom": "Ciné-Images",
+        "ville": "Paris",
+        "description": "Boutique du 68 rue de Babylone spécialisée dans l'affiche de cinéma originale française, américaine et japonaise, avec des pièces vintage à la vente en ligne et en boutique.",
+        "source": "http://www.cine-images.com/"
+      },
+      {
+        "nom": "L'Affiche Française",
+        "ville": "Paris",
+        "description": "Boutique parisienne (109 boulevard Haussmann) et atelier de restauration spécialisés dans les affiches d'époque : authentification, entoilage et vente d'affiches de cinéma anciennes.",
+        "source": "https://affiches-francaises.com/blogs/artistes/talk-with-tristan-arthur-fouasse-affiches-originales"
+      },
+      {
+        "nom": "L'Affiche de Film",
+        "ville": "Paris",
+        "description": "Vente en ligne et à Paris d'affiches de films originales françaises et étrangères, des classiques en 120x160 cm aux affichettes 40x53 cm, avec état détaillé pour chaque pièce.",
+        "source": "https://www.laffichedefilm.com/23-affiches-francaises?resultsPerPage=99999"
+      },
+      {
+        "nom": "Millon",
+        "ville": "Paris",
+        "description": "Maison de ventes aux enchères parisienne organisant des ventes cinéma dédiées, comme la collection René Chateau « La Mémoire du Cinéma » (2026), riches en affiches originales entoilées.",
+        "source": "https://www.millon.com/catalogue/vente4383-collection-rene-chateau-troisieme-partie"
+      },
+      {
+        "nom": "Ader",
+        "ville": "Paris",
+        "description": "Maison de ventes parisienne dont les ventes d'affiches anciennes et « Art du Spectacle » dispersent régulièrement des affiches de films originales, notamment des années 1930-1950.",
+        "source": "http://ader-paris.fr/en/v/18571-art-du-spectacle-collection-andre-bernard?page=5"
+      }
+    ],
+    "accessoires_costumes": [
+      {
+        "nom": "Musée Cinéma et Miniature",
+        "ville": "Lyon",
+        "description": "Plus de 1 000 objets de tournage authentiques sur 2 000 m² dans le Vieux Lyon : costumes originaux (Harry Potter, Spider-Man), hoverboard de Retour vers le futur 3, casque de Dark Vador et animatroniques d'Alien et Jurassic Park.",
+        "source": "https://expositions.museeminiatureetcinema.fr/"
+      },
+      {
+        "nom": "Musée Méliès - La Cinémathèque française",
+        "ville": "Paris",
+        "description": "Le musée permanent de la Cinémathèque (51 rue de Bercy) parcourt l'histoire du cinéma avec appareils anciens, costumes, décors et objets de tournage issus de ses collections, dont l'univers de Georges Méliès.",
+        "source": "https://www.cinematheque.fr/"
+      },
+      {
+        "nom": "Fondation Jérôme Seydoux-Pathé - Galerie des appareils",
+        "ville": "Paris",
+        "description": "Dans le bâtiment Renzo Piano avenue des Gobelins, la Galerie des appareils expose un siècle de caméras et projecteurs Pathé, aux côtés des collections d'affiches et de photographies de la Fondation.",
+        "source": "https://www.pathe.com/en/jerome-seydoux-pathe-foundation/"
+      },
+      {
+        "nom": "Musée Lumière - Institut Lumière",
+        "ville": "Lyon",
+        "description": "Dans la villa familiale des Lumière, rue du Premier-Film, le musée présente le tout premier Cinématographe, des caméras anciennes et les autres inventions des frères Lumière, sur le lieu même de naissance du cinéma.",
+        "source": "https://en.visiterlyon.com/out-and-about/culture-and-leisure/culture-and-museums/museums/musee-lumiere"
+      }
+    ],
+    "salles_extraordinaires": [
+      {
+        "nom": "Le Grand Rex",
+        "ville": "Paris",
+        "description": "Palais Art déco de 1932 sur les Grands Boulevards, doté de la plus grande salle de cinéma d'Europe (environ 2 700 places) sous un ciel étoilé, avec écran géant de 300 m² et visite des coulisses Rex Studios.",
+        "source": "http://www.legrandrex.com/",
+        "reservation": "https://www.legrandrex.com"
+      },
+      {
+        "nom": "Le Louxor - Palais du cinéma",
+        "ville": "Paris",
+        "description": "Cinéma néo-égyptien de 1921 à Barbès, rouvert en 2013 après trente ans de fermeture : façade et grande salle Youssef Chahine décorées de frises, mosaïques et motifs pharaoniques.",
+        "source": "http://www.cinemalouxor.fr/",
+        "reservation": "https://www.louxor-reserver.cotecine.fr/reserver/"
+      },
+      {
+        "nom": "Studio 28",
+        "ville": "Paris",
+        "description": "Plus ancien cinéma d'art et d'essai de Montmartre (1928), rue Tholozé : salle unique de 172 places sous les lustres dessinés par Jean Cocteau, avec bar et jardin, rendue célèbre par Amélie Poulain.",
+        "source": "https://www.cinema-studio28.fr/",
+        "reservation": "https://www.monticketstudio28.cotecine.fr/reserver/"
+      },
+      {
+        "nom": "Le Champo - Espace Jacques-Tati",
+        "ville": "Paris",
+        "description": "Salle de répertoire culte du Quartier Latin ouverte en 1938, classée monument historique, dédiée aux rétrospectives et aux grands auteurs, avec un projecteur 35 mm encore en service dans l'une de ses deux salles.",
+        "source": "https://www.cinema-lechampo.com/le-champo.html",
+        "reservation": "https://www.cinema-lechampo.com/films/horaires.html#/"
+      },
+      {
+        "nom": "Cinéma Le Méliès",
+        "ville": "Montreuil",
+        "description": "Grand cinéma public d'art et d'essai de 6 salles place Jean-Jaurès, dans la ville où Georges Méliès construisit ses studios, à la programmation patrimoine, recherche et jeune public très active.",
+        "source": "http://meliesmontreuil.fr/",
+        "reservation": "http://meliesmontreuil.fr/"
+      },
+      {
+        "nom": "Le Trianon",
+        "ville": "Romainville",
+        "description": "Cinéma public historique d'Est Ensemble, place Carnot, connu pour ses séances festives avec décor, spectacle et buffet avant la projection, ses ciné-concerts et son festival jeune public « Les Enfants font leur cinéma ».",
+        "source": "https://www.cinematrianon.fr/programmes-mensuels?download=187:371",
+        "reservation": "https://romainvilleletrianon.cine.boutique"
+      },
+      {
+        "nom": "Eden Théâtre",
+        "ville": "La Ciotat",
+        "description": "Présentée par son site officiel comme la plus ancienne salle de cinéma au monde encore en activité : première séance payante le 21 mars 1899, avec des films Lumière tournés à La Ciotat.",
+        "source": "https://edencinemalaciotat.com/le-plus-ancien-cinema-du-monde/",
+        "reservation": "http://www.edencinemalaciotat.com/"
+      }
+    ],
+    "adresses_associees": [
+      {
+        "nom": "La Cinémathèque française",
+        "ville": "Paris",
+        "description": "Institution fondée par Henri Langlois installée à Bercy dans le bâtiment de Frank Gehry : projections quotidiennes de patrimoine, expositions, bibliothèque du film et l'une des plus grandes collections cinéma au monde.",
+        "source": "https://www.cinematheque.fr/"
+      },
+      {
+        "nom": "Cinémathèque de Toulouse",
+        "ville": "Toulouse",
+        "description": "Deuxième cinémathèque de France, rue du Taur, rouverte après son réaménagement de 2024-2026 : plus de 1 000 séances par an, expositions, bibliothèque et la première collection d'affiches de cinéma en France (plus de 100 000 pièces, conservées à Balma).",
+        "source": "https://metropole.toulouse.fr/annuaire/cinematheque-de-toulouse"
+      },
+      {
+        "nom": "Potemkine",
+        "ville": "Paris",
+        "description": "Boutique-éditeur de la rue Beaurepaire, près du canal Saint-Martin : DVD, Blu-ray et coffrets collector de classiques restaurés et de cinéma d'auteur, livres et affiches, avec un espace café-librairie.",
+        "source": "https://store.potemkine.fr/dvd/3760377640021-la-planete-sauvage-rene-laloux/"
+      },
+      {
+        "nom": "Forum des images",
+        "ville": "Paris",
+        "description": "Institution de la Ville de Paris au Forum des Halles, 2 rue du Cinéma : cycles, festivals (L'Étrange Festival, Carrefour du cinéma d'animation), rencontres et éducation aux images, cinéma, jeu vidéo et bande dessinée.",
+        "source": "https://www.forumdesimages.fr/populaire-et-inclusif-le-forum-des-images-les-arts-visuels-au-centre-de-paris"
+      },
+      {
+        "nom": "Galerie Cinéma Anne-Dominique Toussaint",
+        "ville": "Paris",
+        "description": "Galerie d'art contemporain du Marais entièrement dédiée au cinéma : expositions d'artistes et de cinéastes inspirés par le 7e art (Antonioni, Klapisch, photographies de plateau), avec une petite salle de projection.",
+        "source": "https://www.galerie-cinema.com"
+      }
+    ],
+    "evenements_cinema": [
+      {
+        "description": "Festival de cinéma le plus médiatisé au monde, chaque année en mai. Prochaine édition vérifiée sur le site officiel : 80e édition, du mardi 11 au samedi 22 mai 2027.",
+        "nom": "Festival de Cannes",
+        "source": "https://www.festival-cannes.com/participer/inscrire-un-film/reglement-cannes-classics/",
+        "ville": "Cannes"
+      },
+      {
+        "description": "Grand festival de cinéma et de patrimoine filmé, chaque année fin juin – début juillet. Prochaine édition vérifiée sur le site officiel : 55e édition, du 25 juin au 3 juillet 2027.",
+        "nom": "Festival La Rochelle Cinéma (Fema)",
+        "source": "https://festival-larochelle.org/",
+        "ville": "La Rochelle"
+      },
+      {
+        "description": "Rendez-vous mondial du film d'animation (avec son marché, le Mifa), chaque année en juin. Prochaine édition vérifiée dans les documents officiels du festival : du 13 au 19 juin 2027.",
+        "nom": "Festival international du film d'animation d'Annecy",
+        "source": "https://www.annecyfestival.com/sites/default/files/2026-11/Annecy2027_CGV_inscriptions_films.pdf",
+        "ville": "Annecy"
+      },
+      {
+        "description": "Festival dédié au cinéma américain, chaque année début septembre. Prochaine édition vérifiée sur la page billetterie officielle : 53e édition, du vendredi 3 au dimanche 12 septembre 2027.",
+        "nom": "Festival du Cinéma Américain de Deauville",
+        "source": "https://www.festival-deauville.com/billetterie/",
+        "ville": "Deauville"
+      },
+      {
+        "description": "Festival du cinéma de patrimoine créé par l'Institut Lumière, chaque année en octobre. Le site officiel de l'Institut Lumière annonce l'édition 2027 du 9 au 17 octobre 2027 (dates lues dans les résultats du site officiel, page non ouverte directement pendant cette recherche : à re-confirmer).",
+        "nom": "Festival Lumière",
+        "source": "https://www.institut-lumiere.org/programmation",
+        "ville": "Lyon"
+      },
+      {
+        "description": "Opération nationale organisée par la FNCF : places à tarif réduit dans toutes les salles participantes, chaque année fin juin – début juillet. Les dates de l'édition 2027 n'étaient PAS confirmées sur le site officiel de la FNCF au moment de la recherche (période habituelle seule retenue).",
+        "nom": "Fête du cinéma",
+        "source": "https://www.fncf.org/online/pid24/les-actions-de-la-federation.html",
+        "ville": "France entière"
+      },
+      {
+        "description": "Filière récurrente « Music and image / film-in-concert » de la saison de la Philharmonie (automne – printemps) : films projetés avec orchestre en direct. Exemples de la saison 26/27 relevés sur le site officiel : Les Demoiselles de Rochefort (19–20 déc. 2026), Metropolis (7 fév. 2027), Charlie Chaplin (27 mars 2027), L'Aurore (11 avr. 2027), Interstellar (22–24 avr. 2027).",
+        "nom": "Ciné-concerts de la Philharmonie de Paris",
+        "source": "https://philharmoniedeparis.fr/en/node/7098",
+        "ville": "Paris"
+      }
+    ],
+    "lieux_tournage": [
+      {
+        "description": "Films associés : Le Fabuleux Destin d'Amélie Poulain (2001). C'est le café où Amélie travaille comme serveuse ; intérieur et extérieur tournés sur place, 15 rue Lepic. On y voit encore l'affiche du film ; le comptoir à tabac du film a été retiré en 2002.",
+        "nom": "Café des Deux Moulins",
+        "source": "https://fr.wikipedia.org/wiki/Café_des_2_Moulins",
+        "ville": "Paris (Montmartre, 18e)"
+      },
+      {
+        "description": "Films associés : Inception (2010) — la séquence des miroirs d'Ariadne sous la colonnade du viaduc du métro ; Le Dernier Tango à Paris (1972) — scène d'ouverture. Pont à deux niveaux de 1905 sur la Seine, ligne 6 du métro au-dessus, allée centrale piétonne (promenade Jean-Paul-Belmondo), vue sur la tour Eiffel.",
+        "nom": "Pont de Bir-Hakeim",
+        "source": "https://scenelocations.com",
+        "ville": "Paris (entre 15e et 16e arrondissements)"
+      },
+      {
+        "description": "Films associés : Dangereusement vôtre / A View to a Kill (1985) — le château et les Grandes Écuries y figurent la propriété de Max Zorin ; scènes aussi à l'hippodrome et en forêt (tournage du 13 au 21 août 1984, d'après la liste des tournages de l'Office de tourisme Chantilly-Senlis). Ouvert au public : château, parc, Grandes Écuries et Musée du Cheval.",
+        "nom": "Château de Chantilly",
+        "source": "https://fr.wikipedia.org/wiki/Château_de_Chantilly",
+        "ville": "Chantilly (Oise)"
+      },
+      {
+        "description": "Films associés : Les Visiteurs (1993) — le Château Comtal y figure le château de Montmirail, scènes à la Porte d'Aude et à la Porte Narbonnaise et sur les remparts ; Robin des Bois, prince des voleurs (1991) ; également Le Corniaud. Cité médiévale fortifiée ouverte à la visite.",
+        "nom": "Cité de Carcassonne",
+        "source": "https://sudfrancemonument.fr",
+        "ville": "Carcassonne (Aude)"
+      }
+    ],
+    "musees_expositions": [
+      {
+        "description": "Collections permanentes : parcours dans l'histoire du cinéma autour de Georges Méliès, à partir des collections exceptionnelles de la Cinémathèque — objets et accessoires de trucages et de magie, appareils (Kinétoscope d'Edison, Cinématographe Lumière), dessins de Star Wars et d'Alien, le robot de Metropolis, le crâne de Mrs Bates de Psychose, la cape de magicien de Méliès, costumes, maquettes, affiches, environ 150 photographies et plus de 300 pièces sur 800 m², plus les films de Méliès projetés.",
+        "nom": "Musée Méliès – Cinémathèque française",
+        "source": "https://www.cinematheque.fr/activite-educatives-a-destination-des-groupes-adultes",
+        "ville": "Paris"
+      },
+      {
+        "description": "Collections permanentes, dans la Villa Lumière (25 rue du Premier-Film) : le Cinématographe n°1, les Autochromes (premières photographies en couleur), objets de pré-cinéma (jouets optiques, lanternes magiques), kinétoscope d'Edison, chronophotographe Demenÿ, Photorama et autres inventions Lumière. Fonds constitué de la collection du Dr Paul Génard et de la collection d'appareils de la Ville de Lyon (acquise en 2003). Le Hangar du Premier-Film est adjacent.",
+        "nom": "Musée Lumière",
+        "source": "https://www.lyon.fr/lieu/musees/musee-de-linstitut-lumiere",
+        "ville": "Lyon"
+      },
+      {
+        "description": "Collections permanentes (2 000 m², 60 rue Saint-Jean) : présentée comme la plus grande collection exposée au monde d'objets de tournage authentiques — plus de 1 000 pièces : accessoires (hoverboard de Retour vers le Futur 3, casque original de Dark Vador, marteau de Thor, masque de The Mask, gant d'Iron Man), costumes originaux (Harry Potter, Spider-Man, GoldenEye), décors et animatroniques (dont la reine d'Alien), effets spéciaux ; plus la collection de miniatures hyperréalistes (plus de 120 scènes, dont plus de 50 de Dan Ohlmann).",
+        "nom": "Musée Cinéma et Miniature",
+        "source": "https://expositions.museeminiatureetcinema.fr/",
+        "ville": "Lyon"
+      },
+      {
+        "description": "Collections permanentes : l'ensemble des collections non-film de Pathé depuis 1896 — affiches, photographies, documents imprimés, appareils et accessoires cinématographiques (Galerie des Appareils), objets, bibliothèque et archives administratives et juridiques. Exposition temporaire vérifiée sur le site officiel de la Fondation : « Écrans sous contraintes : Le Cinéma pendant l'Occupation », du 27 novembre 2026 au 10 juillet 2027 (plus de 300 œuvres et documents).",
+        "nom": "Fondation Jérôme Seydoux-Pathé",
+        "source": "https://www.fondation-jeromeseydoux-pathe.com/upload/medias//dp-cinema-pendant-l-occupation-6ac4c97fa62cb681867777.pdf",
+        "ville": "Paris"
+      }
+    ],
+    "ventes_encheres": [
+      {
+        "description": "Ventes cinéma récurrentes vérifiées : la « Collection René Chateau : La Mémoire du Cinéma » s'est vendue en plusieurs parties en 2026 (première partie le 9 avril 2026, 656 lots ; troisième partie le 23 octobre 2026, environ 540–560 lots) — affiches, photographies, documentation et objets de cinéma ; également une « Collection d'affiches de Monsieur J ». Département joignable via Federica Barolo, expert Christophe Goeury.",
+        "nom": "Millon",
+        "source": "https://www.millon.com/catalogue/vente4383-collection-rene-chateau-troisieme-partie",
+        "ville": "Paris"
+      },
+      {
+        "description": "Plateforme qui héberge régulièrement des ventes cinéma de différentes maisons : en 2026, ventes « Affiches de cinéma » en ligne (5 juillet), la série « Cinéma ! Archives iconographiques du 7e Art » d'Expertisez Enchères (4e partie le 29 novembre 2026) et « PHOTOS II : Cinema Through the Centuries » (11 décembre 2026) — affiches, photographies de tournage et archives du cinéma. La plateforme tient une catégorie permanente « Posters » (affiches) alimentée en continu.",
+        "nom": "Drouot (plateforme drouot.com)",
+        "source": "https://drouot.com/en/c/25/posters",
+        "ville": "en ligne"
+      }
+    ]
+  },
+  "États-Unis": {
+    "affiches_originales": [
+      {
+        "nom": "Heritage Auctions – Movie Posters",
+        "ville": "Dallas",
+        "description": "Maison de ventes de Dallas qui organise des ventes Signature dédiées aux affiches de cinéma originales, dont une vente programmée le 16 janvier 2027.",
+        "source": "https://movieposters.ha.com/c/auction-home.zx?saleNo=42196"
+      },
+      {
+        "nom": "eMoviePoster",
+        "ville": "West Plains",
+        "description": "Ventes aux enchères en ligne spécialisées dans les affiches de cinéma vintage originales, sans prime d'acheteur, avec un calendrier de ventes annoncé jusqu'en décembre 2027.",
+        "source": "https://www.emovieposter.com/learnmore/?page=consign&myfrom=menu"
+      },
+      {
+        "nom": "Posteritati Movie Poster Gallery",
+        "ville": "New York",
+        "description": "Galerie new-yorkaise, 239 Centre Street, qui vend des affiches de cinéma originales du classique hollywoodien au cinéma d'auteur, avec 566 nouvelles affiches ajoutées en décembre 2026.",
+        "source": "https://posteritati.com/unfolding/december-2026-update"
+      },
+      {
+        "nom": "WalterFilm (Walter Reuben, Inc.)",
+        "ville": "West Hollywood",
+        "description": "Marchand fondé en 1982, sur rendez-vous, spécialisé dans les affiches de cinéma vintage originales, photos, lobby cards, scénarios et memorabilia hollywoodienne.",
+        "source": "https://www.walterfilm.com/"
+      }
+    ],
+    "accessoires_costumes": [
+      {
+        "nom": "Propstore – Los Angeles Office",
+        "ville": "Valencia",
+        "description": "Bureau de Los Angeles, à Valencia, qui vend et met aux enchères des accessoires, costumes et décors originaux de films et séries, comme plus de 500 pièces de The Boys en décembre 2026-janvier 2027.",
+        "source": "https://propstore.com/props/"
+      },
+      {
+        "nom": "Academy Museum of Motion Pictures",
+        "ville": "Los Angeles",
+        "description": "Musée de l'Academy, 6067 Wilshire Boulevard, ouvert du mercredi au lundi, avec galeries d'expositions sur le cinéma et projections de films.",
+        "source": "https://www.academymuseum.org/visit"
+      },
+      {
+        "nom": "The Hollywood Museum",
+        "ville": "Los Angeles",
+        "description": "Musée installé dans le Max Factor Building historique, 1660 N. Highland Avenue, dont les 2e et 3e étages sont consacrés aux costumes portés par les stars, avec accessoires et affiches correspondants.",
+        "source": "https://www.thehollywoodmuseum.com/our-history-vision"
+      },
+      {
+        "nom": "Julien's Auctions",
+        "ville": "Beverly Hills",
+        "description": "Maison de ventes présentée comme leader des memorabilia hollywoodiennes, qui vend aux enchères accessoires et costumes iconiques, par exemple de Terminator 2, Jurassic Park et Ghostbusters.",
+        "source": "https://www.juliensauctions.com/en/articles/juliens-unleashes-giant-spiders-terminators-hollywood-legends-sci-fi-horror-action-auction"
+      }
+    ],
+    "salles_extraordinaires": [
+      {
+        "nom": "TCL Chinese Theatre",
+        "ville": "Los Angeles",
+        "description": "Palais de cinéma historique d'Hollywood Boulevard, toujours en activité avec des séances programmées en décembre 2026-janvier 2027 sur son site officiel.",
+        "source": "https://www.tclchinesetheatres.com/films/The-Debut/HO00001609",
+        "reservation": "https://www.tclchinesetheatres.com/"
+      },
+      {
+        "nom": "Egyptian Theatre",
+        "ville": "Los Angeles",
+        "description": "Palais de cinéma de 1922 à Hollywood, rouvert après restauration, qui programme notamment des doubles programmes en 35mm présentés par l'American Cinematheque.",
+        "source": "https://www.egyptiantheatre.com/film/ac-the-man-i-love-nora-prentiss",
+        "reservation": "https://www.americancinematheque.com/now-showing/"
+      },
+      {
+        "nom": "New Beverly Cinema",
+        "ville": "Los Angeles",
+        "description": "Salle de répertoire de Quentin Tarantino, au 7165 Beverly Boulevard, qui ne projette que des copies film, notamment en doubles programmes 35mm tirés en partie de sa collection privée.",
+        "source": "https://thenewbev.com/about/",
+        "reservation": "https://thenewbev.com/"
+      },
+      {
+        "nom": "Castro Theatre",
+        "ville": "San Francisco",
+        "description": "Movie palace de 1922, monument historique du quartier Castro, rouvert en 2026 après 41 millions de dollars de réhabilitation, avec marquise néon et orgue de cinéma restaurés.",
+        "source": "https://thecastro.com/venue-info/",
+        "reservation": "https://thecastro.com/venue-info/tickets-box-office/"
+      },
+      {
+        "nom": "Music Box Theatre",
+        "ville": "Chicago",
+        "description": "Salle historique ouverte le 22 août 1929, 3733 N. Southport Avenue, salle de 700 places au plafond d'étoiles scintillantes dédiée aux films indépendants, étrangers, cultes et classiques.",
+        "source": "https://musicboxtheatre.com/about",
+        "reservation": "https://musicboxtheatre.com/coming-soon"
+      }
+    ],
+    "adresses_associees": [
+      {
+        "nom": "Larry Edmunds Bookshop",
+        "ville": "Los Angeles",
+        "description": "Librairie de cinéma fondée en 1938 sur Hollywood Boulevard, avec plus de 20 000 livres sur le cinéma et 500 000 photos de films, plus affiches et lobby cards.",
+        "source": "https://www.larryedmunds.com/about-us"
+      },
+      {
+        "nom": "Museum of the Moving Image (MoMI)",
+        "ville": "New York",
+        "description": "Musée d'Astoria, 36-01 35 Avenue, consacré à l'image en mouvement, avec l'exposition permanente Behind the Screen et l'exposition Jim Henson, ouvert du jeudi au dimanche.",
+        "source": "https://movingimage.org/"
+      },
+      {
+        "nom": "Warner Bros. Studio Tour Hollywood",
+        "ville": "Burbank",
+        "description": "Visite guidée d'environ 3 heures d'un studio en activité, au 3400 Warner Blvd. à Burbank, entre plateaux, backlots et décors, avec accès renforcé au Property Department sur les formules supérieures.",
+        "source": "https://www.wbstudiotour.com/tickets/"
+      },
+      {
+        "nom": "Paramount Pictures Studio Tour",
+        "ville": "Los Angeles",
+        "description": "Visite quotidienne de 2 heures du studio de Melrose Avenue à Hollywood, passant par le Tour Center, le Prop Warehouse, le New York Backlot et la Bronson Gate.",
+        "source": "https://www.paramount.com/studio-tours"
+      }
+    ],
+    "evenements_cinema": [
+      {
+        "description": "Festival du cinéma classique de Turner Classic Movies, projections dans les salles historiques d'Hollywood. Période habituelle : printemps. Prochaine édition vérifiée sur le site officiel : 8-11 avril 2027, thème « In Good Company: Friendship in Film ».",
+        "nom": "TCM Classic Film Festival",
+        "source": "https://filmfestival.tcm.com/",
+        "ville": "Hollywood, Los Angeles"
+      },
+      {
+        "description": "Festival intimiste en montagne, programme traditionnellement dévoilé à l'ouverture, accès par pass. Période habituelle : week-end du Labor Day, début septembre (53e édition : 4-7 septembre 2026). Dates 2027 NON confirmées sur le site officiel du festival au moment de la vérification (l'office de tourisme local affiche 3-6 septembre 2027, non repris ici comme date officielle).",
+        "nom": "Telluride Film Festival",
+        "source": "https://telluride.life/things-to-do/telluride-film-festival-guide",
+        "ville": "Telluride, Colorado"
+      },
+      {
+        "description": "Grand festival du cinéma indépendant. Il quitte Park City : première édition dans sa nouvelle ville de Boulder, dates vérifiées sur le site officiel du Sundance Institute : 21-31 janvier 2027 (avant-premières mondiales 21-26 janvier, sélection en ligne aux États-Unis 28-31 janvier).",
+        "nom": "Sundance Film Festival",
+        "source": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-feature-film-and-episodic-program-ahead-of-its-first-edition-in-boulder-colorado",
+        "ville": "Boulder, Colorado"
+      },
+      {
+        "description": "Festival présenté par Film at Lincoln Center à Lincoln Center (Alice Tully Hall, Walter Reade Theater, Elinor Bunin Munroe Film Center) et dans les cinq boroughs. Période habituelle : fin septembre à mi-octobre. Dernière édition vérifiée sur la fiche officielle Film at Lincoln Center : 64e édition, 25 septembre-12 octobre 2026 ; dates de la prochaine édition non publiées sur le site officiel au moment de la vérification.",
+        "nom": "New York Film Festival (NYFF)",
+        "source": "https://wp.filmlinc.org/wp-content/uploads/2026/09/NYFF64-FACT-SHEET_UPDATED-OCT.-2026.pdf",
+        "ville": "New York"
+      },
+      {
+        "description": "Festival de l'American Film Institute aux TCL Chinese Theatres : premières tapis rouge, projections spéciales, cinéma du monde, documentaires et courts métrages. Période habituelle : octobre. Dernière édition vérifiée sur le site officiel de l'AFI : 40e édition, 21-25 octobre 2026 ; dates de la prochaine édition non annoncées sur le site officiel au moment de la vérification.",
+        "nom": "AFI Fest",
+        "source": "https://www.afi.com/news/afi-fest-2026-dates-announced-and-submissions-open/",
+        "ville": "Los Angeles (Hollywood)"
+      },
+      {
+        "description": "Festival du film noir de la Film Noir Foundation, né à San Francisco en 2003 mais installé au Grand Lake Theatre d'Oakland. Prochaine édition vérifiée sur le site officiel : Noir City 24, « Blood on the Page », 22-31 janvier 2027, 28 films en 14 doubles programmes, pass complet 225 $.",
+        "nom": "Noir City",
+        "source": "https://www.noircity.com/",
+        "ville": "Oakland, Californie (baie de San Francisco)"
+      },
+      {
+        "description": "Projections plein air emblématiques : films classiques et cultes projetés sur le mur du Cathedral Mausoleum, public en pique-nique sur la Fairbanks Lawn, DJ et photobooth avant la séance. Période habituelle : les samedis soirs de mai à septembre (25e saison en 2026, ouverte le 23 mai 2026). Dates de la saison 2027 non publiées sur cinespia.org au moment de la vérification.",
+        "nom": "Cinespia au Hollywood Forever Cemetery",
+        "source": "https://cinespia.org/event/page/52/",
+        "ville": "Los Angeles"
+      }
+    ],
+    "lieux_tournage": [
+      {
+        "description": "Films associés : La Fureur de vivre / Rebel Without a Cause (1955) et La La Land (2016). L'observatoire, ouvert au public, y joue son propre rôle : intérieur et extérieur dans plusieurs scènes clés de Rebel Without a Cause, premier film à utiliser un planétarium. On y voit le buste de James Dean sur la pelouse ouest, les expositions et le planétarium. Nuance vérifiée pour La La Land : les halls réels ont été tournés sur place, la danse dans le planétarium a été recréée en studio.",
+        "nom": "Griffith Observatory",
+        "source": "https://griffithobservatory.lacity.gov/exhibits/exterior-exhibits/rebel-without-a-cause-monument/",
+        "ville": "Los Angeles"
+      },
+      {
+        "description": "Film associé : Blade Runner (1982), où sa cour intérieure devient l'immeuble de J.F. Sebastian ; la Los Angeles Conservancy le cite aussi parmi plus de huit films dont Double Indemnity et The Artist. Immeuble de bureaux en activité ouvert en 1893 au 304 S. Broadway : on y voit, depuis le rez-de-chaussée accessible au public, la cour de cinq étages sous verrière, les balcons en fer forgé, les escaliers de marbre et les ascenseurs à cage ouverte ; les étages sont privés.",
+        "nom": "Bradbury Building",
+        "source": "https://www.laconservancy.org/learn/historic-places/bradbury-building/?_rt=MTE4fDEwfGxhc3QgcmVtYWluaW5nIHNlYXRzfDE3OTcyMTE2NTg&_rt_nonce=bff7045598",
+        "ville": "Los Angeles"
+      },
+      {
+        "description": "Associé à Star Trek : planètes extraterrestres de la série originale (dont le combat de Kirk contre le Gorn dans « Arena ») et Vulcain dans Star Trek IV: The Voyage Home (identification AFI). Parc de comté ouvert au public : on y marche au pied des formations de grès inclinées mondialement reconnaissables, sentiers, centre d'interprétation et la formation surnommée « Kirk's Rock ».",
+        "nom": "Vasquez Rocks Natural Area Park",
+        "source": "https://scenelocations.com/star-trek-iv-the-voyage-home-vasquez-rocks-natural-area-park",
+        "ville": "Agua Dulce, comté de Los Angeles"
+      },
+      {
+        "description": "Film associé : Forrest Gump (1994), scènes du banc et de l'arrêt de bus tournées côté nord de la place, statue d'Oglethorpe en arrière-plan. À voir sur place : la place et l'angle de prise de vue exacts, mais PAS le banc : c'était un accessoire en fibre de verre, retiré après le tournage ; un des bancs du film, donné par Paramount à la ville, est exposé au Savannah History Museum voisin.",
+        "nom": "Chippewa Square",
+        "source": "https://officialsavannahguide.com/film/forrest-gump",
+        "ville": "Savannah, Géorgie"
+      },
+      {
+        "description": "Films associés : Ghostbusters (1984) et sa suite, dont la façade au 14 North Moore Street (Tribeca) est le quartier général. Caserne FDNY toujours en activité : on ne la visite pas, on admire de l'extérieur, depuis le trottoir, la façade de 1903 et l'enseigne Ghostbusters réplique offerte par les fans en 2021 ; les intérieurs du film ont été tournés à Los Angeles.",
+        "nom": "Firehouse, Hook & Ladder Company 8",
+        "source": "https://scenesfound.com/locations/ghostbusters-firehouse",
+        "ville": "New York"
+      },
+      {
+        "description": "Film associé : Quand Harry rencontre Sally / When Harry Met Sally (1989), scène culte « I'll have what she's having » tournée dans la salle du 205 East Houston Street. Deli toujours en activité depuis 1888 : on peut s'asseoir à la table du film, signalée par le panneau suspendu « Where Harry met Sally… hope you have what she had! », et y manger un pastrami.",
+        "nom": "Katz's Delicatessen",
+        "source": "https://moviz.it/filming-locations/harry-met-sally-katzs-delicatessen",
+        "ville": "New York"
+      },
+      {
+        "description": "Films associés : les westerns de John Ford tournés sur place, de Stagecoach (1939) à The Searchers (1956), en passant par My Darling Clementine, Fort Apache et She Wore a Yellow Ribbon (récit Smithsonian). Parc tribal ouvert au public : la route panoramique en boucle d'environ 17 miles passe par les buttes des Mittens et le point de vue John Ford's Point ; l'arrière-pays ne se visite qu'avec un guide navajo.",
+        "nom": "Monument Valley Navajo Tribal Park",
+        "source": "https://www.smithsonianmag.com/travel/behind-the-scenes-in-monument-valley-4791660/",
+        "ville": "Frontière Utah-Arizona (Nation Navajo)"
+      }
+    ],
+    "musees_expositions": [
+      {
+        "description": "Musée de l'Academy des Oscars (6067 Wilshire Blvd). Collection permanente : exposition centrale Stories of Cinema sur trois niveaux, nourrie de l'Academy Collection (plus de 12 millions de photographies, 190 000 éléments film et vidéo, 80 000 scénarios, 61 000 affiches, 104 000 pièces d'art de production selon le musée), costumes, accessoires et galerie des Oscars. Aucune exposition temporaire retenue ici, faute de dates revérifiées sur la page d'exposition du musée dans cette passe.",
+        "nom": "Academy Museum of Motion Pictures",
+        "source": "https://www.academymuseum.org/content/article/preserving-a-vanishing-art",
+        "ville": "Los Angeles"
+      },
+      {
+        "description": "Collection permanente : Behind the Screen, exposition centrale du musée sur deux étages (environ 15 000 pieds carrés), qui plonge dans la fabrication, la promotion et la projection des films, de la télévision et du numérique, avec environ 1 400 artefacts de la collection permanente, des jouets optiques du XIXe siècle aux outils numériques, et des stations interactives (flipbook, stop-motion).",
+        "nom": "Museum of the Moving Image",
+        "source": "https://movingimage.org/exhibition/behind-the-screen/",
+        "ville": "New York (Astoria, Queens)"
+      },
+      {
+        "description": "Dans l'historic Max Factor Building (1660 N. Highland Ave). Collections permanentes sur quatre étages : plus de 10 000 pièces authentiques selon le musée (costumes, accessoires, affiches, photos, scripts, voitures de stars), les quatre salles de maquillage Max Factor restaurées (Blondes, Redheads, Brownettes, Brunettes, où Marilyn Monroe devint blonde et Lucille Ball rousse) et la plus grande collection d'objets Marilyn Monroe revendiquée par le musée.",
+        "nom": "The Hollywood Museum",
+        "source": "https://www.thehollywoodmuseum.com/our-history-vision",
+        "ville": "Los Angeles (Hollywood)"
+      },
+      {
+        "description": "Musée de la famille Disney au 104 Montgomery Street. Collection permanente : dix galeries interactives chronologiques sur la vie et l'œuvre de Walt Disney (dessins anciens, caméra multiplane, la locomotive Lilly Belle de son train miniature, maquette de Disneyland de 14 pieds, ses 248 prix dont l'Oscar spécial Blanche-Neige). Exposition temporaire vérifiée sur le site officiel : « Awaking Beauty: The Art of Eyvind Earle », 23 octobre 2026-18 avril 2027, art original de La Belle au bois dormant et La Belle et le Clochard.",
+        "nom": "The Walt Disney Family Museum",
+        "source": "https://www.waltdisney.org/exhibitions",
+        "ville": "San Francisco (Presidio)"
+      }
+    ],
+    "ventes_encheres": [
+      {
+        "description": "Départements permanents Movie Posters et Entertainment : ventes Signature et Showcase récurrentes d'affiches de cinéma et de memorabilia film/TV, calendrier officiel en ligne (ex. vente Movie Posters des 13-14 février 2027 et vente Entertainment & Music Memorabilia du 27 février 2027, à Dallas).",
+        "nom": "Heritage Auctions — Movie Posters & Entertainment Memorabilia",
+        "source": "https://movieposters.ha.com/c/auction-home.zx?saleNo=42196",
+        "ville": "Dallas, Texas (et en ligne)"
+      },
+      {
+        "description": "Entertainment Memorabilia Live Auction récurrente (éditions printemps et été à Los Angeles, plus ventes en ligne) : props, costumes et matériel de production originaux de films et séries ; l'édition Los Angeles Summer 2026 comptait plus de 1 400 lots film & TV, enchères en salle au Petersen Automotive Museum et en ligne.",
+        "nom": "Propstore (Prop Store)",
+        "source": "https://propstoreauction.com/auctions/info/id/525",
+        "ville": "Los Angeles / Valencia, Californie (et en ligne)"
+      },
+      {
+        "description": "Ventes Hollywood récurrentes avec Turner Classic Movies, dont le rendez-vous annuel de fin d'année « A Week of Hollywood Legends » (édition 14-18 décembre 2026, plus de 1 000 objets d'écran : props, costumes, scripts, collections de stars) à Gardena et en ligne.",
+        "nom": "Julien's Auctions",
+        "source": "https://www.broadwayworld.com/bwwtv/article/Photos-Juliens-Auctions-and-TCM-to-Hold-Hollywood-Legends-Auction-with-Kirk-Douglas-Catherine-OHara-Items-20261118",
+        "ville": "Gardena / Los Angeles, Californie (et en ligne)"
+      },
+      {
+        "description": "Ventes en ligne spécialisées et récurrentes d'affiches de cinéma vintage et de movie paper : calendrier officiel continu (ventes par thèmes, James Bond, Halloween, et Major Auctions en avril, août et décembre 2027 affichées sur le site), sans prime d'acheteur selon la maison.",
+        "nom": "eMoviePoster",
+        "source": "https://www.emovieposter.com/",
+        "ville": "En ligne (West Plains, Missouri)"
+      },
+      {
+        "description": "Galerie et ventes aux enchères spécialisées animation et Disney : ventes en ligne récurrentes d'art d'animation original, Disneyana et memorabilia (ex. « A World of Wonder », vente de fin d'année du 13 décembre 2026, 729 lots d'art d'animation et trésors Disney, sur sa plateforme d'enchères).",
+        "nom": "Van Eaton Galleries",
+        "source": "https://bid.vegalleries.com/A-World-of-Wonder-Online-Auction_as120436_p7?ps=10",
+        "ville": "Sherman Oaks, Californie (et en ligne)"
+      }
+    ]
+  },
+  "Royaume-Uni": {
+    "affiches_originales": [
+      {
+        "nom": "The Reel Poster Gallery",
+        "ville": "Londres",
+        "description": "Galerie fondée en 1991, référence mondiale des affiches de cinéma originales, consultable en ligne et sur rendez-vous à Mayfair et Kensington.",
+        "source": "https://reelposter.com/about/"
+      },
+      {
+        "nom": "At The Movies",
+        "ville": "Londres",
+        "description": "Boutique de Marylebone, depuis 1998, spécialisée dans les affiches de cinéma originales quasi neuves, les lobby cards et les photos de production.",
+        "source": "https://atthemovies.uk/"
+      },
+      {
+        "nom": "Christie's",
+        "ville": "Londres",
+        "description": "Maison de ventes de King Street qui propose ponctuellement, notamment en ligne, des affiches originales de cinéma, comme les affiches James Bond de la vente Sixty Years of James Bond.",
+        "source": "https://onlineonly.christies.com/s/sixty-years-james-bond-part-ii-online-auction/moonraker-1979-34/158027"
+      },
+      {
+        "nom": "Bonhams — Popular Culture",
+        "ville": "Londres",
+        "description": "Département londonien de la maison de ventes dédié aux affiches de film vintage, aux accessoires utilisés sur les tournages et aux costumes portés à l'écran.",
+        "source": "https://www.bonhams.com/department/COL-ENT/popular-culture/"
+      }
+    ],
+    "accessoires_costumes": [
+      {
+        "nom": "Propstore",
+        "ville": "Londres",
+        "description": "Maison de ventes londonienne d'entertainment memorabilia : accessoires, costumes et pièces originales de films et séries vendus aux enchères, dont la Batsuit de Batman Begins et le Batpod de The Dark Knight.",
+        "source": "https://propstore.com/blog/emla-winter-2026-results/"
+      },
+      {
+        "nom": "V&A — Theatre and Performance Collections",
+        "ville": "Londres",
+        "description": "Le V&A conserve plus de 3 500 costumes de scène et accessoires, du XVIIIe siècle à aujourd'hui, dont des costumes de film comme celui de Fred Astaire dans Shall We Dance.",
+        "source": "https://www.vam.ac.uk/collections/costume"
+      },
+      {
+        "nom": "Angels Costumes",
+        "ville": "Londres",
+        "description": "Plus grande maison de costumes au monde, fondée en 1840 à Hendon : plus d'un million de pièces sur environ 8 miles de portants, pour le cinéma, la télévision et le théâtre.",
+        "source": "https://www.angels.co.uk/tour/"
+      }
+    ],
+    "salles_extraordinaires": [
+      {
+        "nom": "Prince Charles Cinema",
+        "ville": "Londres",
+        "description": "Dernier cinéma indépendant du West End, près de Leicester Square, célèbre pour ses classiques en 35 mm et 70 mm, ses marathons nocturnes et ses séances chantées.",
+        "source": "https://princecharlescinema.com/about/",
+        "reservation": "https://princecharlescinema.com/seasons-events/new-releas/"
+      },
+      {
+        "nom": "Electric Cinema Portobello",
+        "ville": "Londres",
+        "description": "Cinéma historique de Portobello Road (191 Portobello Rd) connu pour ses fauteuils en cuir, ses lits au premier rang et son bar, dans un bâtiment classé Grade II*.",
+        "source": "https://www.electriccinema.co.uk/portobello",
+        "reservation": "https://www.electriccinema.co.uk/portobello/booking-info"
+      },
+      {
+        "nom": "Regent Street Cinema",
+        "ville": "Londres",
+        "description": "Lieu de naissance du cinéma britannique, où les frères Lumière projetèrent leur Cinématographe en 1896 : salle Art déco restaurée, projecteur 35 mm d'origine et orgue Compton en état de marche.",
+        "source": "https://www.regentstreetcinema.com/about-us/",
+        "reservation": "https://www.regentstreetcinema.com/events/"
+      },
+      {
+        "nom": "Duke of York's Picturehouse",
+        "ville": "Brighton",
+        "description": "Présenté par Picturehouse comme le plus ancien cinéma du Royaume-Uni encore en activité, ouvert en 1910, bâtiment classé Grade II à écran unique.",
+        "source": "https://www.picturehouses.com/cinema/duke-of-york-s-picturehouse",
+        "reservation": "https://www.picturehouses.com/cinema/duke-of-york-s-picturehouse/information"
+      },
+      {
+        "nom": "Hyde Park Picture House",
+        "ville": "Leeds",
+        "description": "Cinéma classé Grade II ouvert en 1914, rouvert en juin 2023 après une grande restauration, qui programme films indépendants, classiques et documentaires.",
+        "source": "https://hpph.co.uk/about",
+        "reservation": "https://hpph.co.uk/whats-on?type=alphabetical"
+      }
+    ],
+    "adresses_associees": [
+      {
+        "nom": "Warner Bros. Studio Tour London – The Making of Harry Potter",
+        "ville": "Leavesden (Watford)",
+        "description": "Visite des studios où les huit films Harry Potter ont été tournés : décors authentiques, accessoires et costumes originaux, Grande Salle, Forêt interdite et Poudlard Express.",
+        "source": "https://www.wbstudiotour.co.uk/the-experience/about/"
+      },
+      {
+        "nom": "National Science and Media Museum",
+        "ville": "Bradford",
+        "description": "Musée national consacré à la photographie, au film et à la télévision, avec trois salles dont Pictureville, seul lieu public au Royaume-Uni équipé pour le Cinerama, et un IMAX ouvert en 1983.",
+        "source": "https://www.scienceandmediamuseum.org.uk/"
+      },
+      {
+        "nom": "Forbidden Planet — London Megastore",
+        "ville": "Londres",
+        "description": "Megastore de Shaftesbury Avenue, plus grand détaillant britannique de science-fiction et de culture culte : comics, livres de cinéma, figurines et produits dérivés de films et séries.",
+        "source": "https://forbiddenplanet.com/help/page/about-us/"
+      },
+      {
+        "nom": "BFI Southbank — BFI Reuben Library",
+        "ville": "Londres",
+        "description": "Au sein du BFI Southbank, bibliothèque gratuite ouverte à tous, présentée comme la plus grande collection de livres, revues et documents numérisés sur le film, la télévision et l'image animée, avec la Mediatheque d'archives en accès libre.",
+        "source": "https://www.bfi.org.uk/bfi-southbank"
+      }
+    ],
+    "evenements_cinema": [
+      {
+        "description": "Festival majeur du BFI, chaque année en octobre, autour de BFI Southbank et de salles londoniennes. Prochaine édition vérifiée sur la page officielle du programme BFI 2027 : 71e édition du 6 au 17 octobre 2027. L'édition 2026 (70e) a eu lieu du 7 au 18 octobre 2026.",
+        "nom": "BFI London Film Festival",
+        "source": "https://www.bfi.org.uk/news/bfi-programme-2027",
+        "ville": "Londres"
+      },
+      {
+        "description": "Plus grand événement queer de cinéma du Royaume-Uni selon le BFI, à BFI Southbank, période habituelle en mars. Prochaine édition vérifiée sur le site officiel du BFI : 41e édition du 17 au 28 mars 2027.",
+        "nom": "BFI Flare: London LGBTQIA+ Film Festival",
+        "source": "https://www.bfi.org.uk/explore-our-festivals/submissions-2027-edition-bfi-flare-london-lgbtqia-film-festival",
+        "ville": "Londres"
+      },
+      {
+        "description": "Festival historique (créé en 1947), période habituelle : une semaine à la mi-août, pendant les festivals d'Édimbourg. La page officielle ouverte confirme l'édition 2026 du 13 au 19 août 2026 ; les dates de l'édition 2027 n'ont PAS été confirmées sur le site officiel ouvert, donc aucune date 2027 n'est donnée ici.",
+        "nom": "Edinburgh International Film Festival",
+        "source": "https://www.edfilmfest.org/eiff-2025-annual-review/",
+        "ville": "Édimbourg"
+      },
+      {
+        "description": "Festival phare de l'Écosse, organisé par Glasgow Film (qui exploite aussi le Glasgow Film Theatre), période habituelle fin février-début mars. Prochaine édition vérifiée sur le site officiel du festival : du 24 février au 7 mars 2027.",
+        "nom": "Glasgow Film Festival",
+        "source": "https://www.glasgowfilmfest.org/glasgow-film-festival-2027-dates-announced/",
+        "ville": "Glasgow"
+      },
+      {
+        "description": "L'un des plus grands festivals du Royaume-Uni, 18 jours, période habituelle fin octobre-novembre (40e édition : 29 octobre-15 novembre 2026). La page d'accueil officielle annonce les soumissions ouvertes pour la 41e édition, du 28 octobre au 14 novembre 2027.",
+        "nom": "Leeds International Film Festival (LIFF)",
+        "source": "https://www.leedsfilm.com/",
+        "ville": "Leeds"
+      },
+      {
+        "description": "Rendez-vous récurrent toute l'année : saisons thématiques et rétrospectives d'auteurs à BFI Southbank. Programme officiel 2027 déjà annoncé, par exemple : saison David Cronenberg (janvier-mars 2027), saisons Merle Oberon et Ryusuke Hamaguchi (janvier 2027), saison cinéma caribéen (février-mars 2027), 3e BFI Film on Film Festival (10-13 juin 2027).",
+        "nom": "Saisons et rétrospectives du BFI Southbank",
+        "source": "https://www.bfi.org.uk/news/bfi-programme-2027",
+        "ville": "Londres"
+      }
+    ],
+    "lieux_tournage": [
+      {
+        "description": "Librairie réelle au 13 Blenheim Crescent qui a INSPIRÉ la librairie de voyage de Coup de foudre à Notting Hill (1999) : son intérieur a été recopié pour le décor du film, selon sa propre présentation. Nuance vérifiée : ce n'est pas la devanture filmée — l'extérieur de la librairie du film est le 142 Portobello Road, aujourd'hui une boutique de souvenirs. On y voit une vraie librairie indépendante, ouverte au public, avec une importante section voyage.",
+        "nom": "The Notting Hill Bookshop",
+        "source": "https://uk.bookshop.org/shop/thenottinghillbookshop",
+        "ville": "Londres"
+      },
+      {
+        "description": "Harry Potter : dans le hall principal de la gare, à côté de la boutique Harry Potter officielle, un chariot à bagages encastré dans un mur de briques sous le panneau « Platform 9¾ », spot photo en accès libre, sans billet de train, file premier arrivé premier servi. Nuance vérifiée : c'est une installation pour les fans, pas un quai de tournage — les scènes de quais des films n'ont pas été tournées entre les quais 9 et 10 réels.",
+        "nom": "Platform 9¾, gare de King's Cross",
+        "source": "https://www.guide-to-london.net/attractions/family-and-experiences/platform-nine-and-three-quarters",
+        "ville": "Londres"
+      },
+      {
+        "description": "Harry Potter à l'école des sorciers et Harry Potter et la Chambre des secrets : le château y figure Poudlard. Le site officiel du château indique que le tournage a eu lieu dans l'Outer Bailey (première leçon de vol sur balai), l'Inner Bailey (atterrissage forcé de la voiture volante), les cours et la Lion Arch. Sur place : visites guidées « film tour » et Broomstick Training sur le lieu même de la leçon de vol ; réouverture annoncée en mars 2027 selon le château.",
+        "nom": "Alnwick Castle",
+        "source": "https://www.alnwickcastle.com/about-alnwick-castle/alnwick-castle-on-screen/harry-potter-at-alnwick-castle",
+        "ville": "Alnwick (Northumberland)"
+      },
+      {
+        "description": "Village médiéval habité, sans attraction payante : le site officiel du village confirme qu'il a servi de décor à Doctor Dolittle (1967), Stardust (2007), The Wolfman (2010) et War Horse (2011). On y voit en accès libre la rue principale, le Market Cross, l'église St Andrew's et le By Brook ; les maisons sont privées. Visite courte, environ 30 à 45 minutes selon le site du village.",
+        "nom": "Castle Combe",
+        "source": "https://www.castlecombe.org.uk/faqs.html",
+        "ville": "Castle Combe (Wiltshire)"
+      },
+      {
+        "description": "Village et abbaye du National Trust. La page officielle du National Trust sur ses lieux de tournage indique que le village fut Meryton dans Orgueil et Préjugés (Pride and Prejudice, BBC, 1995) et que Lacock Abbey est devenue l'intérieur de Poudlard dans des scènes des films Harry Potter. On y voit le village resté proche de son aspect d'il y a 300 ans et les cloîtres de l'abbaye.",
+        "nom": "Lacock et Lacock Abbey",
+        "source": "https://www.nationaltrust.Org.uk/discover/film-tv/top-film-locations-at-the-national-trust",
+        "ville": "Lacock (Wiltshire)"
+      },
+      {
+        "description": "Skyfall (2012) : le National Trust for Scotland confirme dans son guide des lieux de tournage que les montagnes de Glen Coe ont accueilli James Bond dans Skyfall, et que Bond et M traversent le glen en voiture par l'A82 en route vers la maison ancestrale de Bond. On y voit la vallée, ses sommets et la route A82 ; la maison « Skyfall Lodge » n'existe pas sur place, c'était un décor construit ailleurs.",
+        "nom": "Glen Coe (Glencoe)",
+        "source": "https://www.nts.org.uk/travel-trade-resources/set-jetting-in-scotland",
+        "ville": "Glencoe (Highlands, Écosse)"
+      }
+    ],
+    "musees_expositions": [
+      {
+        "description": "Collections permanentes : les galeries permanentes Sound and Vision, ouvertes le 10 juillet 2025 sur deux étages, présentent plus de 500 pièces des collections mondiales du musée en photographie, cinéma, télévision, animation, jeu vidéo et son — dont la caméra de Louis Le Prince qui a capturé les premières images animées et le premier projecteur IMAX d'Europe, installé au musée en 1983. Le musée puise dans une collection nationale de plus de trois millions d'objets et abrite aussi le cinéma Pictureville.",
+        "nom": "National Science and Media Museum",
+        "source": "https://www.scienceandmediamuseum.org.uk/node/15416",
+        "ville": "Bradford"
+      },
+      {
+        "description": "Musée caritatif consacré à l'histoire et à l'expérience du cinéma du 1890 à nos jours, installé au 2 Dugard Way. Statut vérifié sur sa page officielle de visite : pas d'horaires d'ouverture réguliers — la collection ne se voit qu'en visite guidée réservée (environ deux heures, dont une trentaine de minutes de courts métrages projetés), 15 £ adulte, 12 £ tarif réduit, accompagnants aidants gratuits.",
+        "nom": "The Cinema Museum",
+        "source": "https://cinemamuseum.org.uk/visit/",
+        "ville": "Londres (Kennington)"
+      },
+      {
+        "description": "Angle collections permanentes : le V&A abrite la National Collection of Performing Arts, fondée en 1924 par le don de Gabrielle Enthoven, présentée dans les galeries permanentes Theatre and Performance du V&A South Kensington (ouvertes en 2009). Selon le V&A, les collections couvrent les arts du spectacle en direct et enregistrés, avec un accent notamment sur le théâtre, la danse, la musique, le divertissement populaire et le film : affiches, programmes, photographies, costumes, décors, accessoires et enregistrements de spectacles. Ce n'est pas un musée du cinéma pur, mais la grande collection nationale britannique des arts de la scène, film inclus.",
+        "nom": "V&A — Theatre & Performance Collections",
+        "source": "https://vanda-production-assets.s3.amazonaws.com/2024/09/11/11/21/09/9c02c03b-ffdf-4f3a-9cc7-f899395dae20/Enthoven%20Unboxed%20Release.pdf",
+        "ville": "Londres (South Kensington)"
+      }
+    ],
+    "ventes_encheres": [
+      {
+        "description": "Ventes cinéma récurrentes confirmées sur sa page officielle des enchères : Propstore tient régulièrement deux formats, des Live Auctions et des ventes en ligne à durée limitée, de props, costumes, artwork et memorabilia de films et séries, authentifiés avec certificat. Sa page précise que les Live Auctions d'automne sont tenues depuis son bureau de Londres (celles d'été depuis Los Angeles) et diffusées en direct en ligne.",
+        "nom": "Propstore (Entertainment Memorabilia)",
+        "source": "https://propstore.com/auctions.action",
+        "ville": "Londres / en ligne"
+      },
+      {
+        "description": "Département permanent confirmé sur sa page officielle : le département Popular Culture de Bonhams, dont les spécialistes film et memorabilia sont basés à Londres, vend affiches de film et de musique vintage, artwork d'animation, props utilisés dans les films, costumes portés à l'écran et archives photographiques. La maison revendique trois des dix records mondiaux pour du memorabilia de cinéma vendu aux enchères.",
+        "nom": "Bonhams — Popular Culture",
+        "source": "https://www.bonhams.com/department/COL-ENT/popular-culture/",
+        "ville": "Londres"
+      },
+      {
+        "description": "Ventes spécialisées récurrentes confirmées sur le site officiel de la maison (Burnt Common Auction Rooms, London Road, Send, Woking, Surrey) : ventes régulières « Entertainment, Memorabilia and Vintage Poster » et ventes film/TV/musique, avec affiches de cinéma (dont des quads britanniques), props et memorabilia — par exemple une vente de deux jours Music, Sporting, Film, TV and Entertainment Memorabilia incluant des pièces de la collection personnelle de Christopher Lee et un balai de production de Harry Potter à l'école des sorciers, avec enchères en ligne en direct.",
+        "nom": "Ewbank's — Entertainment, Memorabilia & Vintage Posters",
+        "source": "https://www.ewbankauctions.co.uk/News-Blog/ewbank-s-to-sell-property-from-the-collection-of-master-of-horror-christopher-lee",
+        "ville": "Send, Woking (Surrey) / en ligne"
+      },
+      {
+        "description": "Ventes cinéma récurrentes confirmées sur ses pages officielles : ventes spécialisées « Movie, TV & Music Posters, Memorabilia » (une édition de 600 lots le 14 novembre 2026, enchères en salle, sur excaliburauctions.com et the-saleroom.com) et une rubrique permanente Movie Collectables : scripts originaux, paperwork de production, concept et costume designs, photographies et matériel promotionnel, notamment James Bond et Star Wars.",
+        "nom": "Excalibur Auctions",
+        "source": "https://www.excaliburauctions.com/movie-collectables-auctions/",
+        "ville": "Royaume-Uni / en ligne"
+      }
+    ]
+  },
+  "Inde": {
+    "affiches_originales": [
+      {
+        "nom": "AstaGuru",
+        "ville": "Mumbai",
+        "description": "Maison de ventes aux enchères dont le département Memorabilia propose des objets signés et souvenirs de Bollywood et d'Hollywood, vérifiés par ses experts avant catalogage.",
+        "source": "https://www.astaguru.com/department/collectables"
+      },
+      {
+        "nom": "Prinseps",
+        "ville": "Mumbai",
+        "description": "Maison de ventes mumbaïkarde, toujours active (ventes annoncées pour février 2027), qui a vendu les affiches originales, lobby cards et song books de l'Estate Riyad Wadia / Wadia Movietone, ainsi que des affiches de Pukar (1939), Sangam (1964) et Sholay (1975).",
+        "source": "https://prinseps.com/auctions/"
+      },
+      {
+        "nom": "Chor Bazaar (boutique Mini Market, Mutton Street)",
+        "ville": "Mumbai",
+        "description": "Marché aux puces historique de Mutton Street où la boutique Mini Market vend de vieilles affiches de Bollywood, au milieu des antiquités et objets vintage.",
+        "source": "https://en.wikipedia.org/wiki/Chor_Bazaar,_Mumbai"
+      }
+    ],
+    "accessoires_costumes": [
+      {
+        "nom": "National Museum of Indian Cinema (NMIC)",
+        "ville": "Mumbai",
+        "description": "Seul musée du cinéma en Inde (Gulshan Mahal, Pedder Road) : affiches et artefacts de films indiens, caméra à manivelle, projecteurs vintage, caméra d'animation Oxberry, table de montage et galerie Satyajit Ray.",
+        "source": "https://nmicindia.com/exhibits/"
+      }
+    ],
+    "salles_extraordinaires": [
+      {
+        "nom": "Raj Mandir Cinema",
+        "ville": "Jaipur",
+        "description": "Cinéma-palais Art Moderne ouvert en 1976, célèbre pour ses intérieurs opulents façon meringue et ses avant-premières de films hindi ; son site officiel le présente comme devenu un lieu touristique majeur de Jaipur, toujours exploité par la famille Surana.",
+        "source": "http://rajmandircinema.com/",
+        "reservation": "http://therajmandir.com/"
+      },
+      {
+        "nom": "Maratha Mandir",
+        "ville": "Mumbai",
+        "description": "Salle mono-écran légendaire qui projette Dilwale Dulhania Le Jayenge (1995) chaque jour depuis 1995 ; en décembre 2026 elle programmait encore la séance quotidienne de DDLJ aux côtés des nouveautés.",
+        "source": "https://www.bollywoodhungama.com/news/bollywood/in-a-rarest-of-rare-move-maratha-mandir-to-screen-five-shows-a-day-of-king-ddlj-and-avengers-doomsday-hollywood-biggies-8-am-show-could-be-the-earliest-in-the-cinema-halls-histor/",
+        "reservation": "https://in.bookmyshow.com/"
+      },
+      {
+        "nom": "Eros Cinema (INOX Eros, IMAX with Laser)",
+        "ville": "Mumbai",
+        "description": "Cinéma Art déco de 1938 à Churchgate, fermé en 2017 puis restauré et rouvert en février 2024 par PVR INOX comme salle IMAX with Laser de 305 places, selon le communiqué officiel de PVR INOX déposé à la Bourse.",
+        "source": "https://nsearchives.nseindia.com/corporate/PVRINOX_09022024111615_PVRINOXOpeningOfScreens09022024.pdf",
+        "reservation": "https://www.inoxmovies.com/"
+      },
+      {
+        "nom": "Regal Cinema",
+        "ville": "Mumbai",
+        "description": "Grand cinéma Art déco de 1933 à Colaba, toujours en activité : depuis juillet 2025, la Film Heritage Foundation y programme des classiques et films restaurés du monde entier.",
+        "source": "https://filmheritagefoundation.co.in/category/cinephilia-cinephiles-corner/",
+        "reservation": "https://in.bookmyshow.com/"
+      }
+    ],
+    "adresses_associees": [
+      {
+        "nom": "Ramoji Film City",
+        "ville": "Hyderabad",
+        "description": "Immense cité-studio visitable en visite guidée en bus vintage : décors permanents dont le plateau de Baahubali, Hawa Mahal, jardins moghols, spectacles et attractions de tournage, avec forfaits de visite vendus sur le site officiel.",
+        "source": "https://www.ramojifilmcity.com/m/studio-tour/ramoji-studio-tour-packages"
+      },
+      {
+        "nom": "Film City Mumbai — Dadasaheb Phalke Chitranagari (Mumbai Filmcity Tour with Bollywood Park)",
+        "ville": "Mumbai",
+        "description": "Complexe de studios d'État à Goregaon East, accessible uniquement en visite guidée réservable (environ 3 h) : décors extérieurs permanents (Raj Mahal, tribunal, fort, grottes) et Bollywood Park, départ porte n°1.",
+        "source": "https://in.bookmyshow.com/activities/mumbai-filmcity-tour/ET00022344"
+      },
+      {
+        "nom": "Film Heritage Foundation",
+        "ville": "Mumbai",
+        "description": "Fondation à but non lucratif fondée en 2014, archive non gouvernementale du cinéma indien : elle conserve en chambre climatisée films, affiches originales, caméras des débuts du cinéma, lobby cards, lettres et scripts, et mène restaurations et ateliers de préservation.",
+        "source": "https://filmheritagefoundation.co.in/preserving-our-film-heritage/archiving-and-preservation/"
+      }
+    ],
+    "evenements_cinema": [
+      {
+        "description": "Festival international annuel reconnu par la FIAPF, organisé par la NFDC et le gouvernement de Goa. Période habituelle : fin novembre. La 57e édition s'est tenue du 20 au 28 novembre 2026 (règlement officiel consulté) ; les dates de la prochaine édition (2027) n'étaient pas encore annoncées sur le site officiel.",
+        "nom": "International Film Festival of India (IFFI)",
+        "source": "https://www.iffigoa.org/international-cinema/rules-regulation",
+        "ville": "Goa (Panaji)"
+      },
+      {
+        "description": "Festival organisé par la Mumbai Academy of Moving Image, habituellement en octobre-novembre (dernière édition confirmée : 19-24 octobre 2024 ; édition 2025 annulée pour restructuration). Aucune date de prochaine édition du festival n'est annoncée sur le site officiel. En revanche, son programme récurrent vérifié sur le site officiel, MAMI Independent, projette gratuitement du cinéma indépendant chaque mercredi à 19h au PVR Lido, Juhu, depuis février 2026.",
+        "nom": "MAMI Mumbai Film Festival",
+        "source": "https://mami.mumbaifilmfestival.com/mami-independent",
+        "ville": "Mumbai"
+      },
+      {
+        "description": "Festival annuel organisé par la Kerala State Chalachitra Academy. Période habituelle : décembre ; la 31e édition s'est tenue du 11 au 18 décembre 2026. Les dates de la prochaine édition (2027) n'étaient pas annoncées sur le site officiel iffk.in au moment de la vérification.",
+        "nom": "International Film Festival of Kerala (IFFK)",
+        "source": "https://iffk.in/",
+        "ville": "Thiruvananthapuram"
+      },
+      {
+        "description": "Festival annuel organisé sous l'égide du département de l'Information et des Affaires culturelles du Bengale-Occidental, centre principal : Nandan. Période habituelle : novembre-décembre (31e édition : 6-13 novembre 2025 ; 32e édition exceptionnellement du 16 au 23 décembre 2026, dates données par le site officiel du festival). Les dates de la prochaine édition (2027) n'étaient pas annoncées.",
+        "nom": "Kolkata International Film Festival (KIFF)",
+        "source": "https://kiff.in/",
+        "ville": "Kolkata"
+      },
+      {
+        "description": "Depuis juillet 2025, la Film Heritage Foundation projette chaque semaine, gratuitement et sans réservation (premier arrivé, premier assis), des classiques et films restaurés du monde entier au Regal Cinema de Mumbai. Prochain rendez-vous daté et vérifié sur le site officiel de la fondation : la rétrospective itinérante « Werner Herzog – The Great India Encounter », 23 films dont les premières mondiales des restaurations 4K de Nosferatu the Vampyre et Aguirre, the Wrath of God ; étape de Mumbai du 12 au 17 janvier 2027 au Regal Cinema, tournée du 12 au 31 janvier 2027 dans six villes.",
+        "nom": "Projections de classiques restaurés de la Film Heritage Foundation",
+        "source": "https://filmheritagefoundation.co.in/werner-herzog-the-great-india-encounter-january-2027/",
+        "ville": "Mumbai"
+      }
+    ],
+    "lieux_tournage": [
+      {
+        "description": "Le palais blanc posé sur le lac Pichola est le repaire insulaire d'Octopussy dans le James Bond Octopussy (1983), tourné à Udaipur selon le document officiel « Film Locations » de Rajasthan Tourism, qui cite aussi le Lake Palace parmi les décors du film autour du lac. À voir : le palais depuis le lac lors d'une promenade en bateau ; l'intérieur du palais-hôtel est réservé à ses clients.",
+        "nom": "Lake Palace (Taj Lake Palace) et lac Pichola",
+        "source": "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/ILM-LOCATIONS.pdf",
+        "ville": "Udaipur"
+      },
+      {
+        "description": "Forteresse rajpoute ouverte au public (site du patrimoine mondial de l'UNESCO). Le document officiel de Rajasthan Tourism atteste que des scènes du classique Mughal-e-Azam (1960) ont été tournées dans le Sheesh Mahal (palais des Miroirs) d'Amber. À voir : le Sheesh Mahal, les cours et les remparts au-dessus du lac Maota.",
+        "nom": "Amber Fort (Amer Fort) – Sheesh Mahal",
+        "source": "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/ILM-LOCATIONS.pdf",
+        "ville": "Jaipur"
+      },
+      {
+        "description": "Le tournage de The Dark Knight Rises (2012) a commencé le 6 mai 2011 à Mehrangarh : le fort fournit le décor extérieur aride qui entoure la prison du « Pit » d'où Bruce Wayne s'évade (l'intérieur de la fosse était un décor construit en studio au Royaume-Uni). Le fort et son musée, gérés par le Mehrangarh Museum Trust, sont ouverts au public tous les jours.",
+        "nom": "Mehrangarh Fort",
+        "source": "https://scenelocations.com/the-dark-knight-rises-mehrangarh-fort",
+        "ville": "Jodhpur"
+      },
+      {
+        "description": "Promenade librement accessible le long de la mer d'Oman et arche monumentale face au port, deux cadres récurrents du cinéma hindi : Marine Drive apparaît notamment dans Wake Up Sid et Munna Bhai MBBS ; la Gateway of India sert de décor à une chanson de Ghajini (« Behka ») et au numéro « Maine Paidal Se Ja Raha Tha » de Hero No 1. À voir : la promenade du « Queen's Necklace » et l'arche, en accès libre.",
+        "nom": "Marine Drive et Gateway of India",
+        "source": "https://www.airasia.com/blog/india/mumbai/bollywood-film-locations/",
+        "ville": "Mumbai"
+      },
+      {
+        "description": "Le tournage principal de Haider (2014), adaptation de Hamlet par Vishal Bhardwaj située au Cachemire, a commencé au Dal Lake en novembre 2013. À voir en shikara ou en houseboat : les jardins flottants, les péniches et, sur la rive, les jardins moghols également utilisés par le film (Nishat Bagh).",
+        "nom": "Dal Lake",
+        "source": "https://en.wikipedia.org/wiki/Haider_(film)",
+        "ville": "Srinagar"
+      }
+    ],
+    "musees_expositions": [
+      {
+        "description": "Musée national du cinéma indien, inauguré en janvier 2019 dans le complexe Films Division, Pedder Road, réparti sur deux bâtiments. Collections permanentes : le Gulshan Mahal, bâtiment patrimonial, retrace en huit salles l'histoire du cinéma indien de l'ère du muet à la Nouvelle Vague ; le nouveau bâtiment présente des expositions interactives, dont les sections « Gandhi and Cinema » et le Children's Film Studio. Fonds exposé : costumes et accessoires de films (armure de Sivaji Ganesan dans Veera Pandya Kattabomman, manteau rouge de M. G. Ramachandran dans Adimai Penn), équipements vintage, affiches, copies de films importants, tracts promotionnels, bandes-son, bandes-annonces, transparents et anciens magazines de cinéma, présentés chronologiquement. Aucune exposition temporaire à dates vérifiées n'est ajoutée.",
+        "nom": "National Museum of Indian Cinema (NMIC)",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1801376&reg=3&lang=2",
+        "ville": "Mumbai"
+      }
+    ],
+    "ventes_encheres": [
+      {
+        "description": "Maison de ventes aux enchères en ligne dont le département permanent Collectibles comprend une section Memorabilia : objets signés, éditions limitées et souvenirs de Bollywood et de Hollywood. Sa page officielle de département indique qu'AstaGuru se présente comme la première maison indienne à célébrer le cinéma indien sur la scène mondiale des enchères, avec une vente inaugurale de memorabilia cinéma (dont un disque de bande originale de The Godfather signé, adjugé 21 13 679 INR). Ventes récurrentes via les catalogues du département, inscription aux enchères sur le site.",
+        "nom": "AstaGuru",
+        "source": "https://www.astaguru.com/department/collectables",
+        "ville": "en ligne"
+      }
+    ]
+  },
+  "Japon": {
+    "affiches_originales": [
+      {
+        "nom": "Mandarake Nakano — Katsudo Shashinkan (活動写真館)",
+        "ville": "Tokyo",
+        "description": "Au 2e étage de Nakano Broadway, boutique Mandarake spécialisée dans les affiches de cinéma japonaises, pamphlets et scénarios, avec ventes thématiques régulières (affiches Kurosawa, Godzilla, Ken Takakura annoncées sur le site officiel).",
+        "source": "https://www.mandarake.co.jp/dir/nkn/photo/2026/12/23/1226.html"
+      },
+      {
+        "nom": "Yaguchi Shoten (矢口書店)",
+        "ville": "Tokyo",
+        "description": "Librairie ancienne de Jimbocho fondée en 1918, spécialisée cinéma et théâtre : affiches B1, pamphlets de films, scénarios et livres de cinéma d'occasion, avec arrivages listés en ligne.",
+        "source": "https://ameblo.jp/yaguchishoten/entry-12986488207.html"
+      }
+    ],
+    "accessoires_costumes": [
+      {
+        "nom": "Toei Kyoto Studio Park (Uzumasa Eigamura)",
+        "ville": "Kyoto",
+        "description": "Seul parc à thème jidaigeki du Japon selon son site officiel : on y marche dans un décor de rue d'époque Edo utilisé pour plus de 200 tournages par an et on peut se déguiser en geisha ou en samouraï.",
+        "source": "https://global.toei-eigamura.com/"
+      },
+      {
+        "nom": "Ghibli Park",
+        "ville": "Nagakute (Aichi)",
+        "description": "Parc en cinq zones reconstituant les décors des films Ghibli, dont le château de Howl, la maison de Satsuki et Mei et le Grand Entrepôt avec ses expositions et sa salle de projection.",
+        "source": "https://ghibli-park.jp/en/"
+      },
+      {
+        "nom": "Ghibli Museum, Mitaka",
+        "ville": "Mitaka (Tokyo)",
+        "description": "Musée du Studio Ghibli ouvert et en activité (avis officiel du 25 décembre 2026, billetterie sur réservation), consacré à l'univers et aux expositions du studio.",
+        "source": "https://www.ghibli-museum.jp/en/tickets/"
+      }
+    ],
+    "salles_extraordinaires": [
+      {
+        "nom": "Shin-Bungeiza",
+        "ville": "Tokyo",
+        "description": "Salle de répertoire d'Ikebukuro en activité avec programme quotidien vérifié fin décembre 2026 et début janvier 2027, rétrospectives, séances spéciales et programmes de nuit.",
+        "source": "http://www.shin-bungeiza.com/",
+        "reservation": "http://www.shin-bungeiza.com/"
+      },
+      {
+        "nom": "Waseda Shochiku",
+        "ville": "Tokyo",
+        "description": "Meigaza historique de Takadanobaba en activité : doubles programmes hebdomadaires en 35 mm et DCP, classiques japonais (Ozu, Naruse, Mizoguchi) et cinéma mondial, programme officiel en ligne pour décembre 2026-janvier 2027.",
+        "source": "https://wasedashochiku.co.jp/",
+        "reservation": null
+      },
+      {
+        "nom": "National Film Archive of Japan (NFAJ)",
+        "ville": "Tokyo",
+        "description": "Unique institution nationale du film au Japon : projections quotidiennes dans ses salles de Kyobashi (dont la salle Nagase Memorial Theatre OZU) à partir de sa collection restaurée, et galerie d'exposition permanente sur l'histoire du cinéma japonais.",
+        "source": "https://www.nfaj.go.jp/english/about-nfaj/",
+        "reservation": "https://www.nfaj.go.jp/english/film-program/kyobashi-za2026/"
+      }
+    ],
+    "adresses_associees": [
+      {
+        "nom": "Komiyama Tokyo — Komiyama Shoten (小宮山書店)",
+        "ville": "Tokyo",
+        "description": "Librairie ancienne de Jimbocho (1-7 Kanda Jimbocho) fondée en 1939, spécialisée livres de photographie et d'art, affiches et œuvres d'art, avec boutique physique ouverte selon les horaires publiés sur son site officiel.",
+        "source": "https://www.book-komiyama.co.jp/bookblog/?s&paged=7"
+      },
+      {
+        "nom": "Suginami Animation Museum",
+        "ville": "Tokyo",
+        "description": "Musée gratuit de l'animation japonaise à Suginami (ouvert 10h-18h, fermé le lundi, informations officielles mises à jour en décembre 2026).",
+        "source": "https://sam.or.jp/english_home"
+      },
+      {
+        "nom": "Toei Animation Museum",
+        "ville": "Tokyo",
+        "description": "Musée d'entreprise gratuit de Toei Animation à Nerima, présentant ses œuvres depuis 70 ans et le processus de production, réouverture annoncée le 5 janvier 2027 après la fermeture de fin d'année.",
+        "source": "https://museum.toei-anim.co.jp/en/"
+      },
+      {
+        "nom": "Anime Tokyo Station",
+        "ville": "Tokyo",
+        "description": "Centre gratuit d'Ikebukuro (B1-2F, 2-25-5 Minami-Ikebukuro, ouvert 11h-19h) dédié à l'industrie et à la culture anime, avec expositions spéciales et conservation de matériaux de production.",
+        "source": "https://animetokyo.jp/en/overview/"
+      },
+      {
+        "nom": "Kadokawa Culture Museum (Kadokawa Musashino Museum)",
+        "ville": "Tokorozawa (Saitama)",
+        "description": "Complexe culturel de Tokorozawa Sakura Town combinant bibliothèque, musée d'art et musée, avec sa bibliothèque de manga et light novels de plus de 40 000 titres et ses expositions spéciales.",
+        "source": "https://kadcul.com/en"
+      }
+    ],
+    "evenements_cinema": [
+      {
+        "description": "Plus grand festival international du Japon, dans le quartier Hibiya–Yurakucho–Marunouchi–Ginza. Période habituelle : fin octobre – début novembre, sur 10 jours. Dates de la prochaine édition non confirmées sur le site officiel au moment du contrôle.",
+        "nom": "Tokyo International Film Festival (TIFF)",
+        "source": "https://2026.tiff-jp.net/en/tiff/outline.html",
+        "ville": "Tokyo"
+      },
+      {
+        "description": "Festival du cinéma d'auteur asiatique et indépendant, à Yurakucho (Yurakucho Asahi Hall, Marunouchi Piccadilly, Human Trust Cinema Yurakucho). Période habituelle : fin novembre, sur 10 jours. Dates de la prochaine édition non confirmées sur le site officiel au moment du contrôle.",
+        "nom": "TOKYO FILMeX",
+        "source": "https://www.filmex.jp/en/2026/about.html",
+        "ville": "Tokyo"
+      },
+      {
+        "description": "Festival du cinéma indépendant japonais (jishu-eiga), fondé en 1977, cœur du festival : la compétition PFF Award. Période habituelle : septembre, au National Film Archive of Japan (Kyobashi). Prochaine édition vérifiée : 49e édition, du 17 au 25 septembre 2027, au National Film Archive of Japan (annonce Pia du 25 décembre 2026, qui renvoie au site officiel pff.jp).",
+        "nom": "Pia Film Festival (PFF)",
+        "source": "https://lp.p.pia.jp/article/news/530384/index.html",
+        "ville": "Tokyo"
+      },
+      {
+        "description": "Festival international du documentaire, biennal : il se tient les années impaires, en octobre. Rythme biennal confirmé par le site officiel. Prochaine édition vérifiée sur le site officiel : YIDFF 2027, du 7 au 14 octobre 2027 (compétitions International Competition et New Asian Currents).",
+        "nom": "Yamagata International Documentary Film Festival (YIDFF)",
+        "source": "https://www.yidff.jp/news/26/261201-e.html",
+        "ville": "Yamagata"
+      },
+      {
+        "description": "Festival international d'animation organisé à l'intérieur même du terminal de l'aéroport de New Chitose (salle de cinéma de l'aéroport et Portom Hall). Période habituelle : novembre. Dates de la prochaine édition non confirmées sur le site officiel au moment du contrôle.",
+        "nom": "New Chitose Airport International Animation Festival",
+        "source": "https://airport-anifes.jp/en/",
+        "ville": "Chitose (Hokkaido)"
+      }
+    ],
+    "lieux_tournage": [
+      {
+        "description": "Film associé : Lost in Translation (Sofia Coppola, 2003), tourné sur place — Charlotte traverse avec la foule sous l'écran géant du bâtiment QFRONT. Ce qu'on y voit : le carrefour piéton en « scramble » devant la sortie Hachiko de la gare de Shibuya, plus de 1 000 personnes traversant à chaque feu selon le guide officiel de Tokyo ; accès libre, voie publique.",
+        "nom": "Shibuya Scramble Crossing",
+        "source": "https://www.gotokyo.org/en/spot/78/index.html",
+        "ville": "Tokyo"
+      },
+      {
+        "description": "Film associé : Lost in Translation (2003) — le bar du 52e étage du Shinjuku Park Tower, où se rencontrent Bob et Charlotte. Ce qu'on y voit : le New York Grill & Bar restauré dans son décor noir et chrome d'origine, les fresques de Valerio Adami, la vue sur Tokyo, jazz live ; le bar sert le cocktail « L.I.T. », inspiré du film. Hôtel rouvert le 9 décembre 2025 après 19 mois de rénovation (communiqué officiel Hyatt).",
+        "nom": "New York Bar — Park Hyatt Tokyo",
+        "source": "https://newsroom.hyatt.com/120925-Park-Hyatt-Tokyo-Reopens-Following-19-Month-Renovation?asPDF=1",
+        "ville": "Tokyo"
+      },
+      {
+        "description": "Film associé : Tokyo Story (Voyage à Tokyo, Yasujiro Ozu, 1953), tourné en partie dans la ville. Ce qu'on y voit : le parcours officiel Japan Heritage de la ville signale le Takemuraya, où des scènes classiques du film ont été tournées, et le musée du cinéma d'Onomichi (entrepôt de l'ère Meiji), qui présente les lieux de tournage de la ville et des objets et accessoires de films ; ruelles en pente, temples et front de mer du canal d'Onomichi.",
+        "nom": "Onomichi — Jodo-ji, Takemuraya et Onomichi Motion Picture Museum",
+        "source": "https://nihonisan-onomichi.jp/en/model-course06/",
+        "ville": "Onomichi (Hiroshima)"
+      },
+      {
+        "description": "Films associés : The Wolverine (2013), tourné sur place ; Ponyo sur la falaise (Studio Ghibli, 2008), dont le port fictif a été modelé sur Tomonoura, où Hayao Miyazaki a séjourné deux mois avant le film. Ce qu'on y voit : le port d'époque Edo presque intact — lanterne Joyato, marches de pierre du quai (gangi), digue — et la vieille ville de pêcheurs, selon l'office national du tourisme (JNTO). Présenté comme lieu de tournage pour The Wolverine et comme modèle/inspiration pour Ponyo, pas comme décor reproduit à l'identique.",
+        "nom": "Tomonoura",
+        "source": "https://www.japan.travel/en/spot/875/",
+        "ville": "Fukuyama (Hiroshima)"
+      },
+      {
+        "description": "Lieu de tournage de nombreux films et séries TV japonais, selon la revue officielle du gouvernement japonais Highlighting Japan, qui la décrit comme choisie pour sa vue unique ; elle a aussi illustré trois années de suite les affiches du Seishun 18 Ticket de JR. Ce qu'on y voit : une petite gare sans personnel de la ligne JR Yosan, dont le quai surplombe la mer intérieure de Seto comme un belvédère, célèbre pour ses couchers de soleil.",
+        "nom": "Shimonada Station",
+        "source": "https://www.gov-online.go.jp/pdf/hlj/20220201/hlj202202_22-23_The_Station_by_the_Sea.pdf",
+        "ville": "Iyo (Ehime)"
+      },
+      {
+        "description": "Inspiration — et non lieu de tournage — pour les bains de Yubaba (Aburaya) dans Le Voyage de Chihiro (Studio Ghibli, 2001). Miyazaki, cité par le service presse de Studio Ghibli (2003) : il n'y a pas de modèle unique, beaucoup de sources thermales sont entrées dans le décor, « mais Dogo Onsen y est certainement ». Ce qu'on y voit : un bain public en bois de 1894, bien culturel important, labyrinthe d'escaliers et de salles de repos, rouvert entièrement en juillet 2024 après restauration ; on peut s'y baigner.",
+        "nom": "Dogo Onsen Honkan",
+        "source": "https://en.wikipedia.org/wiki/D%C5%8Dgo_Onsen",
+        "ville": "Matsuyama (Ehime)"
+      }
+    ],
+    "musees_expositions": [
+      {
+        "description": "Collections permanentes : au 7e étage (galerie), l'histoire du cinéma japonais racontée à partir de la collection non-film du NFAJ — affiches, photographies de plateau, appareils et équipements de tournage, effets personnels de cinéastes. Fermée quand l'exposition temporaire est fermée et pendant ses installations, selon la page officielle.",
+        "nom": "National Film Archive of Japan — exposition permanente « Nihon Eiga: The History of Japanese Film »",
+        "source": "https://www.nfaj.go.jp/english/exhibition/historyofjapanesefilm/",
+        "ville": "Tokyo"
+      },
+      {
+        "description": "Collections permanentes : l'exposition permanente « Where a Film is Born », cinq pièces au 1er étage qui suivent la naissance d'un film d'animation (esquisses, storyboards, peinture de décors) ; au sous-sol, le Saturn Theater projette des courts métrages Studio Ghibli exclusifs au musée ; Chat-bus de Mon voisin Totoro et Robot Soldier de Laputa sur le jardin de toit. Entrée uniquement sur réservation datée.",
+        "nom": "Ghibli Museum, Mitaka",
+        "source": "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-842/",
+        "ville": "Mitaka (Tokyo)"
+      },
+      {
+        "description": "Collections permanentes : dans l'enceinte du studio d'Oizumi (Nerima), la zone d'exposition présente l'histoire de Toei Animation et le processus de production ; le grand panneau tactile « Toei Animation Works » permet de parcourir les œuvres successives du studio, avec des matériaux de production exposés. Entrée gratuite.",
+        "nom": "Toei Animation Museum",
+        "source": "https://museum.toei-anim.co.jp/en/exhibition/",
+        "ville": "Tokyo"
+      },
+      {
+        "description": "Collections permanentes : exposition permanente sur l'histoire de l'animation japonaise (frise chronologique depuis 1917), bureaux reconstitués de réalisateurs et directeurs de l'animation, explication de la fabrication d'un anime, coin doublage (afureko), dispositifs d'animation (zoetrope), théâtre de 200 pouces et bibliothèque. Entrée gratuite, à Ogikubo (Suginami).",
+        "nom": "Suginami Animation Museum (Tokyo Polytechnic University Suginami Animation Museum)",
+        "source": "https://experience-suginami.tokyo/2015/08/suginami-animation-museum/",
+        "ville": "Tokyo"
+      },
+      {
+        "description": "Collections permanentes : la vie et l'œuvre d'Osamu Tezuka (Astro Boy, Phoenix, Princess Knight) présentées dans 40 capsules d'exposition modelées sur les machines de survie de Phoenix ; théâtre Atom Vision (films originaux du musée et animation expérimentale de Tezuka) ; bibliothèque d'environ 2 000 de ses livres, traductions en une vingtaine de langues incluses. Attention : fermeture pour travaux du 1er décembre 2026 au 4 mars 2027, réouverture annoncée le 5 mars 2027.",
+        "nom": "Osamu Tezuka Manga Museum (Takarazuka City Tezuka Osamu Memorial Museum)",
+        "source": "https://www.city.takarazuka.hyogo.jp/tezuka/",
+        "ville": "Takarazuka (Hyogo)"
+      }
+    ],
+    "ventes_encheres": [
+      {
+        "description": "Ventes régulières confirmées sur la page officielle des enchères Mandarake : la Big Web Auction (catalogue Zenbu) a lieu 6 fois par an (janvier, mars, mai, juillet, septembre, novembre), et l'Everyday Auction ajoute des lots chaque jour. On y trouve affiches de cinéma, cellulos et dessins originaux d'animation, memorabilia cinéma et anime (numéros spéciaux, par exemple autour de Godzilla : affiches, jouets, documents imprimés, pièces signées).",
+        "nom": "Mandarake Auction (Big Web Auction « Zenbu » et Everyday Auction)",
+        "source": "https://ekizo.mandarake.co.jp/auction/item/indexEn.html?te-uniquekey=199555f4f84",
+        "ville": "en ligne"
+      }
+    ]
+  }
+}
