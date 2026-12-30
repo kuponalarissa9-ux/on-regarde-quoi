@@ -131,10 +131,19 @@ function bindCards(root) {
 }
 function rowHTML(id, title, why, items, type) {
   if (!items || !items.length) return "";
-  return `<div class="row" id="row-${id}">
-    <div class="row-head"><h3>${esc(title)}</h3>${why ? `<span class="why">${esc(why)}</span>` : ""}</div>
+  return `<div class="row" id="row-${id}" data-cat="${esc(id)}">
+    <div class="row-head" role="button" tabindex="0" title="${esc(title)}"><h3>${esc(title)}</h3>${why ? `<span class="why">${esc(why)}</span>` : ""}<span class="row-go" aria-hidden="true">›</span></div>
     <div class="row-scroll">${items.map(it => cardHTML(it, it.media_type || type)).join("")}</div>
   </div>`;
+}
+/* Correction 7 : un clic sur le titre d'une catégorie ouvre la liste
+   complète des titres de cette catégorie pour le pays actif. */
+function bindRowHeads(root) {
+  $$(".row[data-cat] .row-head", root).forEach(h => {
+    const open = () => openCategory(h.parentElement.dataset.cat);
+    h.addEventListener("click", open);
+    h.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+  });
 }
 
 /* ================= Filtres communs ================= */
@@ -146,44 +155,42 @@ function familyParams(type) {
 }
 const QUALITY = { "vote_count.gte": 30, sort_by: "popularity.desc" };
 
-let christianKw = null;
-async function christianKeywords() {
-  if (christianKw) return christianKw;
-  const groups = await Promise.all(["christianity", "jesus", "bible", "christian film"].map(q => TMDB.keywordIds(q).catch(() => [])));
-  christianKw = [...new Set(groups.flat())].join("|");
-  return christianKw;
-}
-
-/* ================= Accueil ================= */
+/* ================= Accueil =================
+   Structure de la première page (correction 6) : 1) Tendances,
+   2) Propositions pour la personne, 3) Plateformes connues dans l'ordre
+   Netflix, Prime Video, Disney+, YouTube ; les autres rangées suivent,
+   sans jamais s'intercaler. */
+const KNOWN_PLATFORMS = ["Netflix", "Prime Video", "Disney+", "YouTube"];
+const HOME_BUILDERS = {};   // id de rangée -> { title, builder, type } (pour la vue catégorie)
 async function loadHome() {
   const wrap = $("#homeRows");
   $("#keyMissing").hidden = TMDB.ready;
   if (!TMDB.ready) { wrap.innerHTML = ""; return; }
   wrap.innerHTML = `<p class="status">${esc(t("loading"))}</p>`;
   const rows = [];
-  const push = (id, title, why, promise, type) => rows.push(promise.then(items => ({ id, title, why, items, type })).catch(() => null));
+  const push = (id, title, why, builder, type) => {
+    HOME_BUILDERS[id] = { title, builder, type };
+    rows.push(builder().then(items => ({ id, title, why, items, type })).catch(() => null));
+  };
 
-  push("trending", t("row_trending"), "", TMDB.trending().then(d => (d.results || []).filter(x => x.media_type !== "person")), "movie");
-  push("foryou", t("row_foryou"), "", buildForYou(), "movie");
-  push("new", t("row_new"), "", buildNew(), "movie");
-  push("mine", t("row_mine"), "", buildMine(), "movie");
-  push("christian", t("row_christian"), "", buildChristian(), "movie");
-  push("novelas", t("row_novelas"), "", buildNovelas(), "tv");
-  push("india", t("row_india"), "", buildIndia(), "movie");
-  push("africa", t("row_africa"), "", buildAfrica(), "movie");
-  push("reality", t("row_reality"), "", TMDB.discoverTV({ with_genres: 10764, ...QUALITY, ...familyParams("tv") }).then(d => d.results || []), "tv");
-  push("docs", t("row_docs"), "", TMDB.discoverMovie({ with_genres: 99, ...QUALITY, ...familyParams("movie") }).then(d => d.results || []), "movie");
-  push("classics", t("row_classics"), "", TMDB.discoverMovie({ "vote_average.gte": 7.5, "vote_count.gte": 800, sort_by: "vote_average.desc", ...familyParams("movie") }).then(d => d.results || []), "movie");
-
-  // Rangées par plateforme de l'utilisatrice (ou les trois grandes par défaut)
-  const mine = S.platforms.length ? S.platforms : ["Netflix", "Prime Video", "Disney+"];
-  for (const name of mine) {
-    push("plat-" + name, t("row_on") + " " + name, "", buildPlatformRow(name), "movie");
+  push("trending", t("row_trending"), t("trending_why"), buildTrending, "movie");
+  push("foryou", t("row_foryou"), "", buildForYou, "movie");
+  for (const name of KNOWN_PLATFORMS) {
+    push("plat-" + name, t("row_on") + " " + name, "", () => buildPlatformRow(name), "movie");
   }
+  push("new", t("row_new"), "", buildNew, "movie");
+  push("mine", t("row_mine"), "", buildMine, "movie");
+  push("novelas", t("row_novelas"), "", buildNovelas, "tv");
+  push("india", t("row_india"), "", buildIndia, "movie");
+  push("africa", t("row_africa"), "", buildAfrica, "movie");
+  push("reality", t("row_reality"), "", () => TMDB.discoverTV({ with_genres: 10764, ...QUALITY, ...familyParams("tv") }).then(d => d.results || []), "tv");
+  push("docs", t("row_docs"), "", () => TMDB.discoverMovie({ with_genres: 99, ...QUALITY, ...familyParams("movie") }).then(d => d.results || []), "movie");
+  push("classics", t("row_classics"), "", () => TMDB.discoverMovie({ "vote_average.gte": 7.5, "vote_count.gte": 800, sort_by: "vote_average.desc", ...familyParams("movie") }).then(d => d.results || []), "movie");
 
   const done = await Promise.all(rows);
   wrap.innerHTML = done.filter(Boolean).map(r => rowHTML(r.id, r.title, r.why, r.items, r.type)).join("") || `<p class="status">${esc(t("error_load"))}</p>`;
   bindCards(wrap);
+  bindRowHeads(wrap);
   const fyHead = $("#row-foryou .row-head");
   if (fyHead) {
     const s = document.createElement("span");
@@ -192,6 +199,93 @@ async function loadHome() {
     s.textContent = hasTastes ? t("because_tastes") : t("because_world");
     fyHead.appendChild(s);
   }
+}
+
+/* ================= Tendances : un titre fort par continent =================
+   Dans le pays actif : on part des tendances mondiales de la semaine, on ne
+   garde que les titres DISPONIBLES dans le pays sélectionné, puis on compose
+   la rangée pour que chaque continent (Afrique, Europe, Asie, Amériques,
+   Océanie) soit représenté par son titre tendance le plus fort, avant de
+   compléter par les autres tendances du pays. Si un continent n'a aucun
+   titre tendance disponible dans le pays, on complète avec le meilleur
+   titre disponible de ce continent pour ce pays (découverte par pays
+   d'origine, disponibilité vérifiée par TMDB pour la région). */
+const CONTINENT_COUNTRIES = {
+  africa: ["DZ", "AO", "BJ", "BW", "BF", "BI", "CM", "CV", "CF", "TD", "KM", "CG", "CD", "CI", "DJ", "EG", "GQ", "ER", "SZ", "ET", "GA", "GM", "GH", "GN", "GW", "KE", "LS", "LR", "LY", "MG", "MW", "ML", "MR", "MU", "MA", "MZ", "NA", "NE", "NG", "RW", "ST", "SN", "SC", "SL", "SO", "SS", "SD", "TZ", "TG", "TN", "UG", "ZM", "ZW", "ZA", "RE", "EH"],
+  europe: ["FR", "GB", "DE", "ES", "IT", "PT", "NL", "BE", "CH", "AT", "IE", "DK", "SE", "NO", "FI", "IS", "PL", "CZ", "SK", "HU", "RO", "BG", "HR", "RS", "BA", "ME", "MK", "AL", "GR", "UA", "BY", "LT", "LV", "EE", "SI", "MT", "LU", "MC", "AD", "RU", "CY"],
+  asia: ["JP", "KR", "CN", "HK", "TW", "IN", "PK", "BD", "LK", "NP", "TH", "VN", "ID", "MY", "SG", "PH", "MM", "KH", "LA", "MN", "KZ", "UZ", "IR", "IQ", "SA", "AE", "QA", "KW", "OM", "YE", "JO", "LB", "IL", "PS", "TR", "AM", "AZ", "GE", "AF", "BT", "BN", "MV", "TL"],
+  americas: ["US", "CA", "MX", "GT", "CU", "DO", "HT", "JM", "BR", "AR", "CL", "CO", "PE", "VE", "EC", "BO", "PY", "UY", "PA", "CR", "NI", "HN", "SV", "BZ", "BS", "TT", "GY", "SR"],
+  oceania: ["AU", "NZ", "FJ", "PG", "SB", "VU", "NC", "PF", "WS", "TO", "KI", "FM", "MH", "PW", "GU", "MP", "AS"]
+};
+const CONTINENT_ORDER = ["africa", "europe", "asia", "americas", "oceania"];
+const COUNTRY_CONTINENT = {};
+for (const [cont, list] of Object.entries(CONTINENT_COUNTRIES)) list.forEach(code => { COUNTRY_CONTINENT[code] = cont; });
+const continentOf = (code) => COUNTRY_CONTINENT[code] || null;
+
+async function bestAvailableFromContinent(cont) {
+  const base = {
+    with_origin_country: CONTINENT_COUNTRIES[cont].join("|"),
+    watch_region: S.country, "with_watch_monetization_types": "flatrate|free|rent|buy",
+    "vote_count.gte": 50, sort_by: "popularity.desc"
+  };
+  const [m, tv] = await Promise.all([
+    TMDB.discoverMovie({ ...base, ...familyParams("movie") }).catch(() => ({ results: [] })),
+    TMDB.discoverTV({ ...base, ...familyParams("tv") }).catch(() => ({ results: [] }))
+  ]);
+  const all = [...(m.results || []).map(x => ({ ...x, media_type: "movie" })), ...(tv.results || []).map(x => ({ ...x, media_type: "tv" }))];
+  all.sort((a, b) => (b.popularity || 0) - (a.popularity || 0));
+  return all[0] || null;
+}
+async function buildTrending() {
+  const pages = await Promise.all([1, 2].map(p => TMDB.call("/trending/all/week", { page: p }).catch(() => ({ results: [] }))));
+  const seen = new Set();
+  let cand = [];
+  pages.forEach(d => (d.results || []).forEach(x => {
+    if ((x.media_type === "movie" || x.media_type === "tv") && !seen.has(x.id)) { seen.add(x.id); cand.push(x); }
+  }));
+  cand = cand.slice(0, 40);
+  // Disponibilité réelle dans le pays actif (même machinerie que les badges).
+  const checked = await Promise.all(cand.map(async x => ({ x, kind: await availability(x.media_type, x.id).catch(() => null) })));
+  const avail = checked.filter(c => c.kind && c.kind !== "none").map(c => c.x);
+  const contOf = (x) => continentOf((x.origin_country && x.origin_country[0]) || "");
+  const byCont = new Map();
+  for (const x of avail) { const c = contOf(x); if (c && !byCont.has(c)) byCont.set(c, x); }
+  const picked = CONTINENT_ORDER.filter(c => byCont.has(c)).map(c => byCont.get(c));
+  const rest = avail.filter(x => !picked.includes(x));
+  const row = [...picked, ...rest].slice(0, 15);
+  // Continents sans titre tendance disponible : compléter au mieux pour ce pays.
+  for (const c of CONTINENT_ORDER) {
+    if (!byCont.has(c)) {
+      const fill = await bestAvailableFromContinent(c).catch(() => null);
+      if (fill && !row.some(x => x.id === fill.id)) row.push(fill);
+    }
+  }
+  return row;
+}
+
+/* ================= Vue catégorie (correction 7) ================= */
+let currentCat = null;
+async function openCategory(id) {
+  const def = HOME_BUILDERS[id];
+  if (!def) return;
+  currentCat = id;
+  showView("category");
+  const status = $("#catStatus"), grid = $("#catResults");
+  $("#catTitle").textContent = def.title;
+  status.textContent = t("loading");
+  grid.innerHTML = "";
+  try {
+    let items = await def.builder();
+    if (id === "foryou") {
+      // Les propositions cliquées suivent aussi le pays actif.
+      const chk = await Promise.all(items.map(async x => ({ x, kind: await availability(x.media_type || def.type, x.id).catch(() => null) })));
+      items = chk.filter(c => c.kind !== "none").map(c => c.x);
+    }
+    const countryName = (COUNTRIES.find(c => c[0] === S.country) || [])[1] || S.country;
+    status.textContent = items.length ? `${def.title} — ${t("availability_in")} ${countryName}` : t("no_results");
+    grid.innerHTML = items.map(it => cardHTML(it, it.media_type || def.type)).join("");
+    bindCards(grid);
+  } catch (e) { status.textContent = t("error_load"); }
 }
 
 async function buildForYou() {
@@ -251,19 +345,38 @@ async function buildMine() {
   return [...(m.results || []).map(x => ({ ...x, media_type: "movie" })), ...(tv.results || []).map(x => ({ ...x, media_type: "tv" }))].slice(0, 20);
 }
 async function buildPlatformRow(name) {
+  if (name === "YouTube") return buildYouTube();
   const found = await TMDB.resolveProviders(S.country, [(PLATFORMS.find(p => p.name === name) || {}).motif || name.toLowerCase()]).catch(() => []);
   if (!found.length) return [];
-  const d = await TMDB.discoverMovie({ with_watch_providers: found[0].provider_id, watch_region: S.country, ...QUALITY, ...familyParams("movie") }).catch(() => ({ results: [] }));
-  return d.results || [];
-}
-async function buildChristian() {
-  const kw = await christianKeywords().catch(() => "");
-  if (!kw) return [];
+  const base = { with_watch_providers: found[0].provider_id, watch_region: S.country, ...QUALITY };
   const [m, tv] = await Promise.all([
-    TMDB.discoverMovie({ with_keywords: kw, "vote_count.gte": 15, sort_by: "popularity.desc", ...familyParams("movie") }).catch(() => ({ results: [] })),
-    TMDB.discoverTV({ with_keywords: kw, "vote_count.gte": 5, sort_by: "popularity.desc", ...familyParams("tv") }).catch(() => ({ results: [] }))
+    TMDB.discoverMovie({ ...base, ...familyParams("movie") }).catch(() => ({ results: [] })),
+    TMDB.discoverTV({ ...base, ...familyParams("tv") }).catch(() => ({ results: [] }))
   ]);
-  return [...(m.results || []).map(x => ({ ...x, media_type: "movie" })), ...(tv.results || []).map(x => ({ ...x, media_type: "tv" }))].slice(0, 20);
+  return [...(m.results || []).map(x => ({ ...x, media_type: "movie" })), ...(tv.results || []).map(x => ({ ...x, media_type: "tv" }))]
+    .sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 20);
+}
+/* YouTube : contenus complets légaux. Si TMDB connaît un fournisseur
+   YouTube pour le pays, on l'utilise ; sinon, repli sur de grands titres
+   très bien notés, dont chaque fiche renvoie vers YouTube. */
+async function buildYouTube() {
+  const found = await TMDB.resolveProviders(S.country, ["youtube"]).catch(() => []);
+  if (found.length) {
+    // Plancher renforcé pour cette rangée : titres bien notés et connus.
+    const base = { with_watch_providers: found.map(p => p.provider_id).join("|"), watch_region: S.country, ...QUALITY, "vote_average.gte": 6.8, "vote_count.gte": 300 };
+    const [m, tv] = await Promise.all([
+      TMDB.discoverMovie({ ...base, ...familyParams("movie") }).catch(() => ({ results: [] })),
+      TMDB.discoverTV({ ...base, ...familyParams("tv") }).catch(() => ({ results: [] }))
+    ]);
+    // Les films complets d'abord (c'est l'esprit de la rangée), les séries complètent.
+    const byPop = (a, b) => (b.popularity || 0) - (a.popularity || 0);
+    const movies = (m.results || []).map(x => ({ ...x, media_type: "movie" })).sort(byPop);
+    const series = (tv.results || []).map(x => ({ ...x, media_type: "tv" })).sort(byPop);
+    const items = [...movies, ...series];
+    if (items.length >= 4) return items.slice(0, 20);
+  }
+  const d = await TMDB.discoverMovie({ "vote_average.gte": 7.6, "vote_count.gte": 1000, sort_by: "popularity.desc", ...familyParams("movie") }).catch(() => ({ results: [] }));
+  return (d.results || []).slice(0, 20);
 }
 async function buildNovelas() {
   const langs = ["es", "pt", "tr"];
@@ -353,8 +466,7 @@ async function exploreGenre(kind, id) {
   status.textContent = t("loading"); grid.innerHTML = "";
   try {
     let items = [];
-    if (kind === "christian") items = await buildChristian();
-    else if (kind === "reality") items = (await TMDB.discoverTV({ with_genres: 10764, ...QUALITY, ...familyParams("tv") })).results || [];
+    if (kind === "reality") items = (await TMDB.discoverTV({ with_genres: 10764, ...QUALITY, ...familyParams("tv") })).results || [];
     else {
       const [m, tv] = await Promise.all([
         TMDB.discoverMovie({ with_genres: id, ...QUALITY, ...familyParams("movie") }),
@@ -371,6 +483,10 @@ async function exploreGenre(kind, id) {
 /* ================= Fiche titre ================= */
 let lastView = "home";
 async function openDetail(type, id) {
+  // Un clic sur une carte ouvre la fiche : refermer d'abord la fenêtre
+  // « Surprends-moi » si elle est ouverte, sinon elle masque la fiche.
+  const sm = $("#surpriseModal");
+  if (sm) sm.hidden = true;
   showView("detail");
   const body = $("#detailBody");
   body.innerHTML = `<p class="status">${esc(t("loading"))}</p>`;
@@ -456,33 +572,96 @@ async function openDetail(type, id) {
   } catch (e) { body.innerHTML = `<p class="status">${esc(t("error_load"))}</p>`; }
 }
 
-/* ================= Surprends-moi ================= */
-const MOODS = [
-  ["fun", [35, 16, 10402]], ["cry", [18, 10749]], ["thrill", [53, 27, 9648, 80]],
-  ["think", [99, 36, 18]], ["escape", [12, 14, 878, 37]], ["family", [10751, 16]]
-];
+/* ================= Surprends-moi =================
+   Objectif : le niveau des recommandations des plateformes. Trois garde-fous :
+   1) Genres par humeur SÉPARÉS films / séries : les identifiants TMDB
+      diffèrent (Aventure film = 12, mais Action-aventure série = 10759 ;
+      Fantastique film = 14, mais SF-fantastique série = 10765). L'ancien
+      code appliquait les identifiants films aux séries : pour « S'évader »
+      ne restait que le Western (37), d'où des titres datés et obscurs.
+   2) Plancher de qualité strict (note ET nombre de votes), assoupli par
+      paliers seulement si le bassin compte moins de 3 titres.
+   3) Classement par notoriété réelle (score combinant popularité, nombre
+      de votes et note) et fenêtre tournante dans les meilleurs :
+      « Trois autres » renouvelle sans jamais baisser en qualité
+      (l'ancien code tirait 3 titres AU HASARD dans la première page). */
+const MOODS_MOVIE = {
+  fun: [35, 16, 10402],        // Comédie, Animation, Musique
+  cry: [18, 10749],            // Drame, Romance
+  thrill: [53, 27, 9648, 80],  // Thriller, Horreur, Mystère, Policier
+  think: [99, 36, 18],         // Documentaire, Histoire, Drame
+  escape: [12, 14, 878, 28],   // Aventure, Fantastique, Science-fiction, Action
+  family: [10751, 16]          // Famille, Animation
+};
+const MOODS_TV = {
+  fun: [35, 16],               // Comédie, Animation
+  cry: [18, 10766],            // Drame, Feuilleton
+  thrill: [80, 9648],          // Policier, Mystère
+  think: [99, 10768],          // Documentaire, Guerre et politique
+  escape: [10759, 10765],      // Action-aventure, SF et fantastique
+  family: [10751, 16, 10762]   // Famille, Animation, Jeunesse
+};
+/* Exclusions séries par humeur : « Être ému » sans les policiers, dont le
+   genre Drame (18), trop générique, noierait sinon la sélection. */
+const MOODS_TV_WITHOUT = { cry: "80" };
+const MOOD_KEYS = Object.keys(MOODS_MOVIE);
 const TIMES = [["30", 30], ["60", 60], ["120", 120], ["series", 0]];
 let surpriseSel = { mood: "fun", time: "60" };
+let surpriseOffset = 0;
+const SURPRISE_TIERS = [
+  { "vote_average.gte": 7.2, "vote_count.gte": 400 },
+  { "vote_average.gte": 7.0, "vote_count.gte": 200 },
+  { "vote_average.gte": 6.6, "vote_count.gte": 100 }
+];
+/* Score de notoriété : la popularité TMDB seule met en tête des dessins
+   animés et des séries datées à forte rotation. En la combinant au nombre
+   de votes (l'acclamation réelle) et à la note, on obtient l'ordre que
+   donnerait une plateforme : pour « S'évader » en séries, Game of Thrones,
+   Stranger Things, The Walking Dead… (vérifié le 30 déc. 2026). */
+const surpriseScore = (x) =>
+  2 * Math.log10((x.popularity || 0) + 1) + 3 * Math.log10((x.vote_count || 0) + 1) + (x.vote_average || 0);
+async function surprisePool(type, extra) {
+  // Ne pas détacher la méthode de TMDB : elle utilise this.call en interne.
+  const discover = (p) => type === "tv" ? TMDB.discoverTV(p) : TMDB.discoverMovie(p);
+  const fam = familyParams(type);
+  for (const tier of SURPRISE_TIERS) {
+    const pages = await Promise.all([1, 2, 3].map(p => {
+      const params = { ...extra, ...fam, ...tier, sort_by: "popularity.desc", page: p };
+      const wg = [extra.without_genres, fam.without_genres].filter(Boolean).join(",");
+      if (wg) params.without_genres = wg; else delete params.without_genres;
+      return discover(params).catch(() => ({ results: [] }));
+    }));
+    const byId = new Map();
+    pages.forEach(d => (d.results || []).forEach(x => byId.set(x.id, x)));
+    const items = [...byId.values()]
+      .filter(x => (x.vote_average || 0) >= tier["vote_average.gte"] && (x.vote_count || 0) >= tier["vote_count.gte"])
+      .sort((a, b) => surpriseScore(b) - surpriseScore(a));
+    if (items.length >= 3) return items;
+  }
+  return [];
+}
 async function runSurprise() {
   const grid = $("#surpriseResults");
   if (!TMDB.ready) { grid.innerHTML = `<p class="status">${esc(t("key_missing_title"))}</p>`; return; }
   grid.innerHTML = `<p class="status">${esc(t("loading"))}</p>`;
   try {
-    const genres = (MOODS.find(m => m[0] === surpriseSel.mood) || MOODS[0])[1];
-    let items = [];
+    let pool, type;
     if (surpriseSel.time === "series") {
-      const d = await TMDB.discoverTV({ with_genres: genres.join("|"), ...QUALITY, ...familyParams("tv") });
-      items = (d.results || []).map(x => ({ ...x, media_type: "tv" }));
+      type = "tv";
+      const extra = { with_genres: (MOODS_TV[surpriseSel.mood] || MOODS_TV.fun).join("|") };
+      if (MOODS_TV_WITHOUT[surpriseSel.mood]) extra.without_genres = MOODS_TV_WITHOUT[surpriseSel.mood];
+      pool = await surprisePool("tv", extra);
     } else {
+      type = "movie";
+      const genres = (MOODS_MOVIE[surpriseSel.mood] || MOODS_MOVIE.fun).join("|");
       const mins = Number(surpriseSel.time);
-      const d = await TMDB.discoverMovie({ with_genres: genres.join("|"), "with_runtime.lte": mins + 25, "with_runtime.gte": Math.max(40, mins - 35), ...QUALITY, ...familyParams("movie") });
-      items = (d.results || []).map(x => ({ ...x, media_type: "movie" }));
-      if (items.length < 3) {
-        const d2 = await TMDB.discoverMovie({ with_genres: genres.join("|"), ...QUALITY, ...familyParams("movie") });
-        items = (d2.results || []).map(x => ({ ...x, media_type: "movie" }));
-      }
+      pool = await surprisePool("movie", { with_genres: genres, "with_runtime.lte": mins + 25, "with_runtime.gte": Math.max(40, mins - 35) });
+      if (pool.length < 3) pool = await surprisePool("movie", { with_genres: genres });
     }
-    const picks = shuffle(items).slice(0, 3);
+    pool = pool.map(x => ({ ...x, media_type: type }));
+    if (surpriseOffset >= pool.length) surpriseOffset = 0;
+    const picks = pool.slice(surpriseOffset, surpriseOffset + 3);
+    surpriseOffset += picks.length;
     grid.innerHTML = picks.map(it => cardHTML(it, it.media_type)).join("") || `<p class="status">${esc(t("no_results"))}</p>`;
     bindCards(grid);
     $("#surpriseAgain").hidden = !picks.length;
@@ -508,22 +687,49 @@ function weekEvent() {
   const week = Math.floor((now - new Date(now.getFullYear(), 0, 1)) / 6048e5);
   return all[week % all.length];
 }
-function lifeEntryHTML(e) {
+/* Correction 5 : présentation « Vraie vie » plus vivante — icône et
+   étiquette par rubrique, événement de la semaine en vraie une, chiffres
+   clés en tête. Le contenu (166 entrées, rubriques, liens) ne change pas. */
+const RUBRIC_META = {
+  affiches_originales: "🖼️", accessoires_costumes: "🎭", salles_extraordinaires: "🎬",
+  adresses_associees: "📍", evenements_cinema: "🎟️", lieux_tournage: "🎥",
+  musees_expositions: "🏛️", ventes_encheres: "🔨"
+};
+function lifeEntryHTML(e, rubric) {
   return `<div class="life-entry">
-    <h4>${esc(e.nom)}</h4><span class="ville">${esc(e.ville || "")}</span>
+    <div class="le-head">
+      <span class="le-icon" aria-hidden="true">${RUBRIC_META[rubric] || "✦"}</span>
+      <div class="le-titles">
+        <span class="le-rubric">${esc(rubricLabel(rubric))}</span>
+        <h4>${esc(e.nom)}</h4>
+      </div>
+    </div>
+    <span class="ville">📍 ${esc(e.ville || "")}</span>
     <p>${esc(e.description || "")}</p>
     <div class="links">
       ${e.reservation ? `<a class="provider-btn" target="_blank" rel="noopener" href="${esc(e.reservation)}">🎟️ ${esc(t("life_book"))}</a>` : ""}
-      ${e.source ? `<a target="_blank" rel="noopener" href="${esc(e.source)}">${esc(t("life_source"))}</a>` : ""}
+      ${e.source ? `<a class="provider-btn" target="_blank" rel="noopener" href="${esc(e.source)}">${esc(t("life_source"))}</a>` : ""}
     </div>
   </div>`;
 }
 function renderLife() {
   if (!LIFE) return;
+  // Chiffres clés en tête de page
+  const totalEntries = Object.values(LIFE).reduce((n, r) => n + Object.values(r).reduce((m, a) => m + a.length, 0), 0);
+  $("#lifeStats").innerHTML = [
+    [totalEntries, t("life_stat_places")],
+    [Object.keys(LIFE).length, t("life_stat_countries")],
+    [Object.keys(LIFE[S.lifeCountry] || {}).length, t("life_stat_rubrics")]
+  ].map(([n, label]) => `<div class="stat"><b>${n}</b><span>${esc(label)}</span></div>`).join("");
+  // Événement de la semaine, présenté comme une vraie une
   const ev = weekEvent();
-  $("#weekEvent").innerHTML = `<div class="wk-label">${esc(t("life_week"))} · ${esc(S.lang === "en" ? (LIFE_COUNTRY_EN[ev.pays] || ev.pays) : ev.pays)}</div>
-    <h3>${esc(ev.nom)}</h3><span class="ville">${esc(ev.ville || "")}</span><p>${esc(ev.description || "")}</p>
-    ${ev.source ? `<div class="links" style="margin-top:8px"><a style="color:var(--gold-soft)" target="_blank" rel="noopener" href="${esc(ev.source)}">${esc(t("life_source"))}</a></div>` : ""}`;
+  $("#weekEvent").innerHTML = `
+    <div class="wk-cover"><span class="wk-badge">★ ${esc(t("life_spotlight"))}</span><span class="wk-emoji" aria-hidden="true">🎬</span></div>
+    <div class="wk-body">
+      <div class="wk-label">${esc(t("life_week"))} · ${esc(S.lang === "en" ? (LIFE_COUNTRY_EN[ev.pays] || ev.pays) : ev.pays)}</div>
+      <h3>${esc(ev.nom)}</h3><span class="ville">📍 ${esc(ev.ville || "")}</span><p>${esc(ev.description || "")}</p>
+      ${ev.source ? `<div class="links"><a class="provider-btn" target="_blank" rel="noopener" href="${esc(ev.source)}">${esc(t("life_source"))}</a></div>` : ""}
+    </div>`;
   $("#lifeCountries").innerHTML = Object.keys(LIFE).map(p =>
     `<button type="button" class="chip ${p === S.lifeCountry ? "active" : ""}" data-lcountry="${esc(p)}">${esc(S.lang === "en" ? (LIFE_COUNTRY_EN[p] || p) : p)}</button>`).join("");
   $$("#lifeCountries [data-lcountry]").forEach(b => b.addEventListener("click", () => { S.lifeCountry = b.dataset.lcountry; save(); renderLife(); }));
@@ -532,9 +738,9 @@ function renderLife() {
     `<button type="button" class="chip ${r === S.lifeRubric ? "active" : ""}" data-lrubric="${esc(r)}">${esc(rubricLabel(r))} · ${(LIFE[S.lifeCountry][r] || []).length}</button>`).join("");
   $$("#lifeRubrics [data-lrubric]").forEach(b => b.addEventListener("click", () => { S.lifeRubric = b.dataset.lrubric; save(); renderLife(); }));
   const entries = (LIFE[S.lifeCountry] || {})[S.lifeRubric] || [];
-  $("#lifeEntries").innerHTML = entries.map(lifeEntryHTML).join("");
+  $("#lifeEntries").innerHTML = entries.map(e => lifeEntryHTML(e, S.lifeRubric)).join("");
   const alerts = (LIFE[S.lifeCountry] || {}).ventes_encheres || [];
-  $("#lifeAlerts").innerHTML = alerts.map(lifeEntryHTML).join("");
+  $("#lifeAlerts").innerHTML = alerts.map(e => lifeEntryHTML(e, "ventes_encheres")).join("");
   renderCollection();
 }
 function renderCollection() {
@@ -602,7 +808,6 @@ function renderExplore() {
     `<button type="button" class="chip" data-cinema="${c.code}">${esc(S.lang === "en" ? c.en : c.fr)}</button>`).join("");
   $$("#countryChips [data-cinema]").forEach(b => b.addEventListener("click", () => exploreCinema(b.dataset.cinema)));
   const specials = [
-    `<button type="button" class="chip" data-genre-special="christian">${esc(t("genre_christian"))}</button>`,
     `<button type="button" class="chip" data-genre-special="reality">${esc(t("genre_reality"))}</button>`
   ];
   $("#genreChips").innerHTML = specials.join("") + GENRES_MOVIE.map(([id, name]) =>
@@ -613,12 +818,12 @@ function renderExplore() {
 
 /* ================= Surprends-moi : construction ================= */
 function renderSurprise() {
-  $("#moodChips").innerHTML = MOODS.map(([k]) =>
+  $("#moodChips").innerHTML = MOOD_KEYS.map(k =>
     `<button type="button" class="chip ${surpriseSel.mood === k ? "active" : ""}" data-mood="${k}">${esc(t("mood_" + k))}</button>`).join("");
-  $$("#moodChips [data-mood]").forEach(b => b.addEventListener("click", () => { surpriseSel.mood = b.dataset.mood; renderSurprise(); }));
+  $$("#moodChips [data-mood]").forEach(b => b.addEventListener("click", () => { surpriseSel.mood = b.dataset.mood; surpriseOffset = 0; renderSurprise(); }));
   $("#timeChips").innerHTML = TIMES.map(([k]) =>
     `<button type="button" class="chip ${surpriseSel.time === k ? "active" : ""}" data-time="${k}">${esc(t("time_" + k))}</button>`).join("");
-  $$("#timeChips [data-time]").forEach(b => b.addEventListener("click", () => { surpriseSel.time = b.dataset.time; renderSurprise(); }));
+  $$("#timeChips [data-time]").forEach(b => b.addEventListener("click", () => { surpriseSel.time = b.dataset.time; surpriseOffset = 0; renderSurprise(); }));
 }
 
 /* ================= Langue ================= */
@@ -633,7 +838,7 @@ function applyLang() {
 /* ================= Navigation ================= */
 function showView(name) {
   if (name !== "detail") lastView = name;
-  ["home", "search", "explore", "life", "list", "detail", "share"].forEach(v => { $("#view-" + v).hidden = v !== name; });
+  ["home", "search", "category", "explore", "life", "list", "detail", "share"].forEach(v => { $("#view-" + v).hidden = v !== name; });
   $$(".tabbar [data-nav]").forEach(b => b.classList.toggle("active", b.dataset.nav === name));
   window.scrollTo({ top: 0 });
   if (name === "home") loadHome();
@@ -647,14 +852,16 @@ function init() {
   const cs = $("#countrySelect");
   cs.innerHTML = COUNTRIES.map(([code, name]) => `<option value="${code}">${esc(name)}</option>`).join("");
   cs.value = S.country;
-  cs.addEventListener("change", () => { S.country = cs.value; save(); loadHome(); });
+  cs.addEventListener("change", () => {
+    S.country = cs.value; save(); loadHome();
+    // Correction 7 : si une catégorie est ouverte, sa liste suit le nouveau pays.
+    if (currentCat && !$("#view-category").hidden) openCategory(currentCat);
+  });
   $("#langSelect").addEventListener("change", (e) => {
     S.lang = e.target.value; save(); applyLang();
     showView($("#view-detail").hidden ? (lastView || "home") : "detail");
     if (LIFE) renderLife();
   });
-  $("#btnParis").addEventListener("click", () => { S.country = "FR"; cs.value = "FR"; save(); loadHome(); });
-  $("#btnKin").addEventListener("click", () => { S.country = "CD"; cs.value = "CD"; save(); loadHome(); });
   $("#familyToggle").checked = S.family;
   $("#familyNote").hidden = !S.family;
   $("#familyToggle").addEventListener("change", (e) => {
@@ -664,7 +871,9 @@ function init() {
   });
   $$(".tabbar [data-nav]").forEach(b => b.addEventListener("click", () => showView(b.dataset.nav)));
   $("#btnBack").addEventListener("click", () => showView(lastView || "home"));
-  $("#searchForm").addEventListener("submit", (e) => { e.preventDefault(); doSearch($("#searchInput").value.trim()); });
+  $("#btnCatBack").addEventListener("click", () => showView("home"));
+  // Correction 4 : la recherche vit en haut de page ; elle affiche ses résultats.
+  $("#searchForm").addEventListener("submit", (e) => { e.preventDefault(); showView("search"); doSearch($("#searchInput").value.trim()); });
   $("#btnSurprise").addEventListener("click", () => { $("#surpriseModal").hidden = false; renderSurprise(); });
   $("#surpriseClose").addEventListener("click", () => { $("#surpriseModal").hidden = true; });
   $("#surpriseGo").addEventListener("click", runSurprise);
