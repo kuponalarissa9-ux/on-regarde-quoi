@@ -13,35 +13,39 @@
 </head>
 <body>
 
-<!-- ============ EN-TÊTE : logo (jamais traduit), langue, pays ============ -->
+<!-- ============ EN-TÊTE : recherche (toujours visible, au-dessus du logo),
+     logo (jamais traduit), langue, pays du catalogue ============ -->
 <header class="topbar">
-  <img class="topbar-logo" src="assets/logo.webp" alt="On regarde quoi ?">
-  <div class="topbar-controls">
-    <label class="ctl">
-      <span data-i18n="lang_label">Langue</span>
-      <select id="langSelect" aria-label="Langue">
-        <option value="fr">FR</option>
-        <option value="en">EN</option>
-      </select>
-    </label>
-    <label class="ctl">
-      <span data-i18n="country_label">Pays du catalogue</span>
-      <select id="countrySelect" aria-label="Pays du catalogue"></select>
-    </label>
+  <form class="topsearch" id="searchForm" role="search">
+    <input type="search" id="searchInput" data-i18n-ph="search_ph" autocomplete="off" enterkeyhint="search">
+    <button class="btn-gold" type="submit" data-i18n="search_btn">Chercher</button>
+  </form>
+  <div class="topbar-row">
+    <img class="topbar-logo" src="assets/logo.webp" alt="On regarde quoi ?">
+    <div class="topbar-controls">
+      <label class="ctl">
+        <span data-i18n="lang_label">Langue</span>
+        <select id="langSelect" aria-label="Langue">
+          <option value="fr">FR</option>
+          <option value="en">EN</option>
+        </select>
+      </label>
+      <label class="ctl">
+        <span data-i18n="country_label">Pays du catalogue</span>
+        <select id="countrySelect" aria-label="Pays du catalogue"></select>
+      </label>
+    </div>
   </div>
 </header>
 
-<!-- Raccourci « le pays qui vous suit » : Paris / Kinshasa -->
-<div class="followbar">
-  <span class="followbar-label" data-i18n="follows">Le pays qui vous suit</span>
-  <button class="chip" id="btnParis" type="button">Paris</button>
-  <button class="chip" id="btnKin" type="button">Kinshasa</button>
+<!-- Mode famille (seul élément conservé de l'ancienne barre) -->
+<div class="familybar">
   <label class="family-toggle">
     <input type="checkbox" id="familyToggle">
     <span data-i18n="family_mode">Mode famille</span>
   </label>
 </div>
-<p class="family-note" id="familyNote" hidden data-i18n="family_on">Mode famille activé : sélection douce, films chrétiens compris.</p>
+<p class="family-note" id="familyNote" hidden data-i18n="family_on">Mode famille activé : sélection douce pour toute la famille.</p>
 
 <main id="main">
 
@@ -59,14 +63,19 @@
     <div id="homeRows"></div>
   </section>
 
-  <!-- ============ VUE RECHERCHE ============ -->
+  <!-- ============ VUE RÉSULTATS DE RECHERCHE (formulaire en haut de page) ============ -->
   <section class="view" id="view-search" hidden>
-    <form class="searchbar" id="searchForm">
-      <input type="search" id="searchInput" data-i18n-ph="search_ph" autocomplete="off">
-      <button class="btn-gold" type="submit" data-i18n="search_btn">Chercher</button>
-    </form>
+    <h2 data-i18n="search_title">Résultats de recherche</h2>
     <p class="status" id="searchStatus"></p>
     <div class="grid" id="searchResults"></div>
+  </section>
+
+  <!-- ============ VUE CATÉGORIE (rangée cliquée : titres du pays actif) ============ -->
+  <section class="view" id="view-category" hidden>
+    <button class="btn-back" id="btnCatBack" type="button">← <span data-i18n="back">Retour</span></button>
+    <h2 id="catTitle"></h2>
+    <p class="status" id="catStatus"></p>
+    <div class="grid" id="catResults"></div>
   </section>
 
   <!-- ============ VUE EXPLORER ============ -->
@@ -83,8 +92,11 @@
 
   <!-- ============ VUE VRAIE VIE ============ -->
   <section class="view" id="view-life" hidden>
-    <h2 data-i18n="life_title">Le cinéma dans la vraie vie</h2>
-    <p class="intro" data-i18n="life_intro"></p>
+    <div class="life-hero">
+      <h2 data-i18n="life_title">Le cinéma dans la vraie vie</h2>
+      <p class="intro" data-i18n="life_intro"></p>
+      <div class="life-stats" id="lifeStats"></div>
+    </div>
     <div class="week-card" id="weekEvent"></div>
     <div class="chips" id="lifeCountries"></div>
     <div class="chips" id="lifeRubrics"></div>
@@ -157,7 +169,6 @@
 <!-- ============ NAVIGATION BASSE ============ -->
 <nav class="tabbar">
   <button type="button" data-nav="home" class="active">🏠<span data-i18n="tab_home">Accueil</span></button>
-  <button type="button" data-nav="search">🔎<span data-i18n="tab_search">Rechercher</span></button>
   <button type="button" data-nav="explore">🌍<span data-i18n="tab_explore">Explorer</span></button>
   <button type="button" data-nav="life">🎟️<span data-i18n="tab_life">Vraie vie</span></button>
   <button type="button" data-nav="list">⭐<span data-i18n="tab_list">Ma liste</span></button>
